@@ -7,7 +7,7 @@ The menu customization system allows you to customize nearly every menu in the g
 
 Customizations are applied to menus by writing them into customization files.
 
-To make it as simple as possible, the file type of said customization files is TXT (e.g. mainmenu.txt).<br>
+To make it as simple as possible, the file type of said customization files is "TXT" (e.g. mainmenu.txt).<br>
 You can create one by **right-clicking** into a folder and click on **New -> Textfile**.
 
 So before starting to customize a menu, its necessary to create a customization file for the menu you want to edit in **/.minecraft/config/fancymenu/customization/**.
@@ -66,7 +66,7 @@ A working section to add a texture to a menu can look like this:
 Customization sections are shortable and its not needed to add every possible variable for an `action` to every section, if not needed.<br>
 Many variables have default values, like `width` and `height` for textures or `scale` for textlines.
 
-You can add as many customization sections to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu to multiple files.<br>
+You can add as many customization sections to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu type to multiple files.<br>
 If two files contain the same `action` for the same object, the `action` of the last scanned file overrides the previous ones.
 
 
