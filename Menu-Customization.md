@@ -142,3 +142,12 @@ If two files contain the same `action` for the same object, the `action` of the 
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the animation by the given value. This will not override its animation properties.                                                                         | orientation = top-right  |
 | width       | The animation width                                                                                              | No        | The width of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties.  | width = 50               |
 | height      | The animation height                                                                                             | No        | The height of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties. | height = 50              |
+
+
+## Apply customizations without restarting the game
+
+All actions in customization files can be applied without restarting the game!
+
+You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
+
+**NOTE:** This feature does **NOT** apply changes made to the config or animations!
