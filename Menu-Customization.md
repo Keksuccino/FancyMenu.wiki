@@ -63,4 +63,18 @@ If two files contain the same `action` for the same object, the `action` of the 
 
 ## Action types and its variables
 
---
+### animatebackground
+
+| Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
+|-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
+| name            | The animation name. | Yes       | The name you gave your animation in its properties.               | name = someanimation    |
+| replayanimation | true, false         | No        | If the animation should replay every time the menu opens. | replayanimation = false |
+
+### hidebutton
+
+| Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
+|------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| identifier | Button key or id    | Yes       | The button identifier. Can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+
+### renamebutton
+
