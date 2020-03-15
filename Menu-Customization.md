@@ -74,7 +74,32 @@ If two files contain the same `action` for the same object, the `action` of the 
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
-| identifier | Button key or id    | Yes       | The button identifier. Can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 
 ### renamebutton
 
+| Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
+|------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| value      | The new button label | Yes       | The new button label which overrides the old one.                                                                                                     | value = Cool Button                              |
+
+### resizebutton
+
+| Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
+|------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| width      | The new button width  | No        | Changes the width of a button.                                                                                                                        | width = 100                                      |
+| height     | The new button height | No        | Changes the height of a button.                                                                                                                       | height = 20                                      |
+
+### movebutton
+
+| Variable    | Assignable value(s)                                                                                                        | Mandatory | Description                                                                                                                                           | Examples                                         |
+|-------------|----------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| identifier  | Button key or id                                                                                                           | Yes       | The button identifier. Can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%; identifier = the.button.key |
+| x           | The horizontal button position                                                                                             | No        | Moves the button to the new position on its horizontal axis.                                                                                          | x = -100                                         |
+| y           | The vertical button position                                                                                               | No        | Moves the button to the new position on its vertical axis.                                                                                            | y = +20                                           |
+| orientation | original, top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the button by the given `orientation` value.                                                                                                   | orientation = top-centered                       |
+
+### addtext
+
+---
