@@ -54,5 +54,13 @@ A working section to add a texture to a menu can look like this:
   `y = 20`<br>
 `}`
 
-You can add as many customization actions to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu to multiple files.<br>
-If two files contain the same action for the same object, the action of the last scanned file overrides the previous ones.
+Customization sections are shortable and its not needed to add every possible variable for an `action` to every section, if not needed.<br>
+Many variables have default values, like `width` and `height` for textures or `scale` for textlines.
+
+You can add as many customization sections to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu to multiple files.<br>
+If two files contain the same `action` for the same object, the `action` of the last scanned file overrides the previous ones.
+
+
+## Action types and its variables
+
+--
