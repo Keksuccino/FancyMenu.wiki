@@ -1,8 +1,8 @@
 ## About
 
-You can make animations by yourself and display it as menu backgrounds or as gif-like animation in menus.
+You can make animations by yourself and display them as menu backgrounds or gif-like animations in menus.
 
-Just think of all the memes you could put in menus with this!
+_Just think of all the memes you could put in menus with this!_
 
 
 ## Getting started
