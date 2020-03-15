@@ -36,6 +36,15 @@ The basic layout of every menu customization file should be:
   `variable = some_value`<br>
 `}`
 
+On top of every customization file has to be its `type`. For now, there's only one type (`menu`).
+
+The `type` variable is followed by the `type-meta`. This section starts with `type-meta {` and ends with `}`.<br>
+For menus, there is only one variable to specify in this section, which is called `identifier`.<br>
+This variable specifies the menu type you want to customize by its "menu identifier".<br>
+For example, the identifier for the main menu is `net.minecraft.client.gui.screen.MainMenuScreen`.<br>
+The menu identifier can be found by clicking on "Menu Info", located at the top left of supported menus, if not disabled in the config.
+
+After telling the system which menu you want to customize, the REAL customization part begins.<br>
 Every customization section starts with `customization {` and ends with `}`.
 
 Customization sections always contains an `action` variable like `movebutton` to specify what you want to do in this section.
