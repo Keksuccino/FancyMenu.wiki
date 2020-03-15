@@ -9,10 +9,10 @@ Just think of all the memes you could put in menus with this!
 
 Every animation has to be in its own folder located at **/.minecraft/config/fancymenu/animations/**.
 
-To make an animation gets recognized as this by the system, it needs to have a properties file located in its root directory. So if you named your animation folder "myanimation", the properties files should be located at "/config/fancymain/animations/myanimation/properties.txt".<br>
-**This file always needs to be called "properties.txt"!**
+To make an animation gets recognized as this by the system, it needs to have a properties file located in its root directory. So if you named your animation folder "myanimation", the properties file should be located at "/config/fancymain/animations/myanimation/properties.txt".<br>
+**This file always needs to be named "properties.txt"!**
 
-Similar to customization files, the file type animation property files is "TXT".
+Similar to customization files, the file type of animation property files is "TXT".
 
 All frames of your animation have to be in a folder named "animation" inside your root animation folder (same path as the properties.txt file).<br>
 These frames needs to be named like 1.png, 2.png, 3.png and so on, to get displayed in the correct order.<br>
