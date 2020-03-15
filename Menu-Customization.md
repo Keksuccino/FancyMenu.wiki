@@ -38,7 +38,21 @@ The basic layout of every menu customization file should be:
 
 Every customization section starts with `customization {` and ends with `}`.
 
-Sections always contains an `action` variable like `movebutton` to specify what you want to do in this section.
+Customization sections always contains an `action` variable like `movebutton` to specify what you want to do in this section.
+
+Other customization variables in sections can variate. They depend on the `action` type you choose for your section and can be everything (e.g. `name` or `orientation`).
+
+A working section to add a texture to a menu can look like this:
+
+`customization {`<br>
+  `action = addtexture`<br>
+  `path = mytextures/custom_texture.jpg`<br>
+  `orientation = top-centered`<br>
+  `width = 200`<br>
+  `height = 200`<br>
+  `x = -100`<br>
+  `y = 20`<br>
+`}`
 
 You can add as many customization actions to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu to multiple files.<br>
 If two files contain the same action for the same object, the action of the last scanned file overrides the previous ones.
