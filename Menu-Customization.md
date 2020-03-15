@@ -27,5 +27,18 @@ The basic layout of every menu customization file should be:
 
 `customization {`<br>
   `action = the_action_type`<br>
-  `other_variable = some_value`<br>
+  `variable = some_value`<br>
+  `other_variable = some_other_value`<br>
 `}`
+
+`customization {`<br>
+  `action = another_action_type`<br>
+  `variable = some_value`<br>
+`}`
+
+Every customization section starts with `customization {` and ends with `}`.
+
+Sections always contains an `action` variable like `movebutton` to specify what you want to do in this section.
+
+You can add as many customization actions to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu to multiple files.<br>
+If two files contain the same action for the same object, the action of the last scanned file overrides the previous ones.
