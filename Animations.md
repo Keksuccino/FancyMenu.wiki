@@ -49,4 +49,4 @@ Other variables like `width` or `fps` are pretty much self-explaining, so I save
 
 If you're done with preparing and setting-up your animation, you can use it in the customization system for actions like `animatebackground` or `addanimation`. To identify your animations, use the `name` you specified in your animation properties file.
 
-**NOTE:** Don't forget to **restart your game** after you edited an animation or added a new one, because animations are only loaded when the game starts.
+**NOTE:** Don't forget to **restart your game** after you've edited an animation or added a new one, because animations are only loaded when the game starts.
