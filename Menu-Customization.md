@@ -41,7 +41,7 @@ On top of every customization file has to be its `type`. For now, there's only o
 The `type` variable is followed by the `type-meta`. This section starts with `type-meta {` and ends with `}`.<br>
 For menus, there is only one variable to specify in this section, which is called `identifier`.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
-For example, the identifier for the main menu is `net.minecraft.client.gui.screen.MainMenuScreen`.<br>
+For example, the identifier for the main menu in Minecraft 1.15.2 is `net.minecraft.client.gui.screen.MainMenuScreen`.<br>
 The menu identifier can be found by clicking on "Menu Info", located at the top left of supported menus, if not disabled in the config.
 
 After telling the system which menu you want to customize, the REAL customization part begins.<br>
