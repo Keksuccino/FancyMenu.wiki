@@ -51,7 +51,7 @@ Customization sections always contains an `action` variable like `movebutton` to
 
 Other customization variables in sections can variate. They depend on the `action` type you choose for your section and can be everything (e.g. `name` or `orientation`).
 
-A working section to add a texture to a menu can look like this:
+A functional section to add a texture to a menu can look like this:
 
 `customization {`<br>
   `action = addtexture`<br>
