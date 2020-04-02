@@ -150,4 +150,4 @@ All actions in customization files can be applied without restarting the game!
 
 You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
 
-**NOTE:** This feature does **NOT** apply changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) or animations!
+**NOTE:** This feature does **NOT** apply changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) or [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations)!
