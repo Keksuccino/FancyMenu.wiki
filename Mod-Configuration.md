@@ -14,7 +14,7 @@ You can find the _.minecraft_ folder by searching for "%appdata%" in the windows
 
 | Variable                 | Default | Assignable values | Description                                                                                                         |
 |--------------------------|---------|-------------------|---------------------------------------------------------------------------------------------------------------------|
-| showcustomizationbuttons | true    | true/false        | If "true", the customization buttons (Button Info, Menu Info, Reload) will be shown on top of every supported menu. |
+| showcustomizationbuttons | true    | true/false        | Shows FancyMenu's customization buttons (Button Info, Menu Info, Reload) on top of every supported menu. |
 
 ### Mainmenu
 
