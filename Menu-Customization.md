@@ -184,8 +184,12 @@ If two files contain the same `action` for the same object, the `action` of the 
 
 ## Apply customizations without restarting the game
 
-All actions in customization files can be applied without restarting the game!
+All changed made to customization files can be applied without restarting the game!
 
 You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
 
 > **NOTE:** This feature also applys changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration), but you still have to restart your game to load new [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations).
+
+## Using the Layout Creator
+
+If you dont want to write customization files on your own, you can let a fancy GUI work for you! You can find the Layout Creator by clicking on the "Create Layout" button on the top-right corner of menus, if you have customization buttons enabled in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration)!
