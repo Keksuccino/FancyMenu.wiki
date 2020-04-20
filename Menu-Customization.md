@@ -21,8 +21,10 @@ The basic layout of every menu customization file should be:
 
 `type = menu`
 
-`type-meta {`<br>
+`customization-meta {`<br>
   `identifier = the.identifier.of.your.menu`<br>
+  `renderorder = background`<br>
+  `requiredmods = optifine, chisel`<br>
 `}`
 
 `customization {`<br>
@@ -38,11 +40,25 @@ The basic layout of every menu customization file should be:
 
 On top of every customization file has to be its `type`. For now, there's only one type (`menu`).
 
-The `type` variable is followed by the `type-meta`. This section starts with `type-meta {` and ends with `}`.<br>
-For menus, there is only one variable to specify in this section, which is called `identifier`.<br>
+The `type` variable is followed by the `customization-meta`. This section starts with `customization-meta {` and ends with `}`.<br>
+
+There are several variables you can put into this section:<br>
+
+| Variable         | Assignable value(s)            | Mandatory | Description                                                                                                                       | Examples                         |
+|------------------|--------------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| identifier       | The menu identifier.           | Yes       | The identifier of the mod you want to customize. You can find it by clicking on the "Menu Info" in the top-left corner of a menu. | identifier = the.menu.identifier |
+| renderorder      | background/foreground          | No        | Specifies if all customizations of this file should be rendered behind or on top of all default object in the menu.               | renderorder = background         |
+| minimummcversion | The minimum minecraft version. | No        | If you want to limit your file to specific Minecraft versions, use this.                                                          | minimummcversion = 1.14.4        |
+| maximummcversion | The maximum Minecraft version. | No        | "                                                                                                                                 | maximummcversion = 1.15          |
+| minimumfmversion | The minimum FancyMenu version. | No        | If you want to limit your file to specific FancyMenu versions, use this.                                                          | minimumfmversion = 1.0           |
+| maximumfmversion | The maximum FancyMenu version. | No        | "                                                                                                                                 | maximumfmversion = 1.0.2         |
+
+The most important of all these is the `identifier` variable.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
 For example, the identifier for the main menu in Minecraft 1.15.2 is `net.minecraft.client.gui.screen.MainMenuScreen`.<br>
-The menu identifier can be found by clicking on "Menu Info", located at the top left of supported menus, if not disabled in the config.
+The menu identifier can be found by clicking on "Menu Info", located at the top-left of supported menus, if not disabled in the config.<br>
+
+> **NOTE:** The identifier for the same type of menu is NOT always the same for different versions of Minecraft and mods you want to customize!<br>
 
 After telling the system which menu you want to customize, the REAL customization part begins.<br>
 Every customization section starts with `customization {` and ends with `}`.
