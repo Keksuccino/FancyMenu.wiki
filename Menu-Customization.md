@@ -2,6 +2,7 @@
 
 The menu customization system allows you to customize nearly every menu in the game, even menus from other mods!
 
+> **NOTE:** You can now use the [Layout Creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) to customize menus as easy as never before!
 
 ## Getting started
 
