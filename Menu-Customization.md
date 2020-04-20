@@ -79,6 +79,27 @@ If two files contain the same `action` for the same object, the `action` of the 
 | name            | The animation name. | Yes       | The name you gave your animation in its properties.               | name = someanimation    |
 | replayanimation | true, false         | No        | If the animation should replay every time the menu opens. | replayanimation = false |
 
+### texturizebackground
+
+| Variable | Assignable value(s) | Mandatory | Description               | Examples                |
+|----------|---------------------|-----------|---------------------------|-------------------------|
+| path     | The image path.     | Yes       | Specifies the image path. | path = images/image.jpg |
+
+### addaudio
+
+| Variable | Assignable value(s) | Mandatory | Description                                                 | Examples                  |
+|----------|---------------------|-----------|-------------------------------------------------------------|---------------------------|
+| path     | The audio path.     | Yes       | Specifies the audio path. **Only WAV files are supported!** | path = myaudios/audio.wav |
+| loop     | true/false          | No        | If the audio should be looped or not.                       | loop = true               |
+
+### addbutton
+
+| Variable     | Assignable value(s)  | Mandatory   | Description                                                                                                                                          | Examples                  |
+|--------------|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
+| label        | The button label.    | Yes (but..) | The label can't be empty, but a single space is enough.                                                                                              | label = My button         |
+| buttonaction | openlink/sendmessage | Yes         | Specifies what the button should do when clicked. (Tip: "sendmessage" can also be used to send commands!)                                            | buttonaction = openlink   |
+| value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
+
 ### hidebutton
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
