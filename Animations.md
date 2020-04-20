@@ -19,7 +19,7 @@ These frames needs to be named like 1.png, 2.png, 3.png and so on, to get displa
 
 Valid file types for frames are **PNG** and **JPEG/JPG**.
 
-If you want to play an "intro" before the main animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like you put your animation frames in the "animation" folder.
+If you want to play some "intro" frames before the main animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like how you've put your animation frames in the "animation" folder). Intros only play ONE single time at the beginning of an animation, even if the animation is in loop mode. You can replay the intro everytime the animation gets reloaded by adding `replayanimation = true` to your animation properties file.
 
 ## Setting up the animation
 
@@ -34,14 +34,17 @@ The basic layout of every animation properties file should be:
 `height = 1080`<br>
 `x = 0`<br>
 `y = 0`<br>
+`replayintro = true`<br>
 
-All possible variables are used in the above example.
+All animation variables are used in the above example.
 
 The most important variable of this file is the `name` variable.<br>
 This is the name of your animation. You need this to **identify your animation** in the **customization system** (and maybe other stuff in the future).
 
 The `loop` variable is used to specify if the animation is looped like a GIF or just plays one time and stops on the last frame.<br>
 If `loop` is set to `false`, the last frame of the animation is displayed permanently after it finished playing.
+
+`replayintro` is used to determine if the animation should replay its intro everytime it gets loaded (along with a menu) or if it should only play one time and then never again.
 
 Other variables like `width` or `fps` are pretty much self-explaining, so I save you some time and will not write about every single one in detail.
 
