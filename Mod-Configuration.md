@@ -22,11 +22,21 @@ You can find the _.minecraft_ folder by searching for "%appdata%" in the windows
 |-------------------------|---------|----------------------|------------------------------------------------------------------------------------------------------|
 | hidebranding            | true    | true/false           | Hides the branding text in the bottom-left corner of the main menu.                                  |
 | hidelogo                | false   | true/false           | Hides the default minecraft logo in the main menu.                                                   |
-| hidesplashtext          | false   | true/false           | Hides the yellow splash text in the main menu.                                                       |
 | hiderealmsnotifications | false   | true/false           | Hides the notification indicators shown at the left side of the "Realms" button.                     |
 | showmainmenufooter      | true    | true/false           | Shows the text footer (Discover more..) added by FancyMenu in the main menu.                         |
-| buttonfadein            | true    | true/false           | Shows a custom fade-in animation for the main menu buttons.                                          |
-| mainmenufadeinframe     | 1       | The animation frame. | The animation frame at which the buttons should start fading in, if "buttonfadein" is set to "true". |
 
+### Mainmenu Splash
 
+| Variable       | Default | Assignable values   | Description                                                            |
+|----------------|---------|---------------------|------------------------------------------------------------------------|
+| hidesplashtext | false   | true/false          | If the splash text should be hidden or not.                            |
+| splashrotation | -20     | The rotation value. | Sets the rotation for the splash text.                                 |
+| splashoffsetx  | 0       | The X offset.       | Sets the horizontal offset based on the original splash text position. |
+| splashoffsety  | 0       | The Y offset.       | Sets the vertical offset based on the original splash text position.   |
+
+### Loading
+
+| Variable           | Default | Assignable values   | Description                                                                                                                                    |
+|--------------------|---------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| gameintroanimation | [empty] | The animation name. | Specify an animation (by its animation name) which should play as intro before the main menu is displayed. (Like all the cool games out there) |
 
