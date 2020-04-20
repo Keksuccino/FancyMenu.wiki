@@ -52,7 +52,7 @@ There are several variables you can put into this section:<br>
 | maximummcversion | The maximum Minecraft version.      | No        | "                                                                                                                                 | maximummcversion = 1.15             |
 | minimumfmversion | The minimum FancyMenu version.      | No        | If you want to limit your file to specific FancyMenu versions, use this.                                                          | minimumfmversion = 1.0              |
 | maximumfmversion | The maximum FancyMenu version.      | No        | "                                                                                                                                 | maximumfmversion = 1.0.2            |
-| requiredmods     | Required mods, seperated by commas. | No        | Specify mods which have to be loaded for the customization file to work. You have to use the mod's mod-id here.                   | requiredmods = amodid, anothermodid |
+| requiredmods     | Required mods, separated by commas. | No        | Specify mods which have to be loaded for the customization file to work. You have to use the mod's mod-id here.                   | requiredmods = amodid, anothermodid |
 
 The most important of all these is the `identifier` variable.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
