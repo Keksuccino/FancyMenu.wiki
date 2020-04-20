@@ -21,6 +21,8 @@ Valid file types for frames are **PNG** and **JPEG/JPG**.
 
 If you want to play some "intro" frames before the main animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like how you've put your animation frames in the "animation" folder). Intros only play ONE single time at the beginning of an animation, even if the animation is in loop mode. You can replay the intro everytime the animation gets reloaded by adding `replayanimation = true` to your animation properties file.
 
+You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an "audio" folder in your animation root directory and put your WAV sound files in it! The audio file for the main animation must be named "mainaudio.wav" and the audio for the intro must be named "introaudio.wav".
+
 ## Setting up the animation
 
 After you prepared your animation folder with a properties.txt file, a folder named "animation" (filled with your animation frames) and an optional folder named "intro" with your intro frames (if you want to include one in your animation), you're almost done, but you need to fill your properties.txt file with some important stuff, before your animation is ready.
