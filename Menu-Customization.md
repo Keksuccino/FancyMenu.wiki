@@ -193,4 +193,4 @@ You only need to click on the "Reload" button, located in the top right of suppo
 
 ## Using the Layout Creator
 
-If you dont want to write customization files on your own, you can let a fancy GUI work for you! You can find the Layout Creator by clicking on the "Create Layout" button on the top-right corner of menus, if you have customization buttons enabled in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration)!
+If you don't want to write customization files on your own, just let a fancy GUI do the work for you! You can find the Layout Creator by clicking on the "Create Layout" button on the top-right corner of menus, if you have customization buttons enabled in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration)!
