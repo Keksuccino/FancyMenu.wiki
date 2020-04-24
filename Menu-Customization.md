@@ -103,14 +103,14 @@ Add a static image as menu background.
 
 | Variable | Assignable value(s) | Mandatory | Description               | Examples                |
 |----------|---------------------|-----------|---------------------------|-------------------------|
-| path     | The image path.     | Yes       | Specifies the image path. | path = images/image.jpg |
+| path     | The image path.     | Yes       | Specifies the image path. The image should be inside "config/fancymenu". | path = images/image.jpg |
 
 ### addaudio
 Add audio to menus which will start playing when the menu loads.
 
 | Variable | Assignable value(s) | Mandatory | Description                                                 | Examples                  |
 |----------|---------------------|-----------|-------------------------------------------------------------|---------------------------|
-| path     | The audio path.     | Yes       | Specifies the audio path. **Only WAV files are supported!** | path = myaudios/audio.wav |
+| path     | The audio path.     | Yes       | Specifies the audio path. The audio should be inside "config/fancymenu". **Only WAV files are supported!** | path = myaudios/audio.wav |
 | loop     | true/false          | No        | If the audio should be looped or not.                       | loop = true               |
 
 ### addbutton
@@ -174,7 +174,7 @@ Add an image to a menu.
 
 | Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                                                                                                                                  | Examples                      |
 |-------------|------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| path        | The texture path                                                                                                 | Yes       | The path of your texture. This can either be the full path like "C:\full\path\to\texture.png" or a short path like "config\fancymenu\texture.png", which always starts in the ".minecraft" folder. **Valid texture types are PNG and JPEG/JPG.** | path = textures/mytexture.jpg |
+| path        | The texture path                                                                                                 | Yes       | The path of your image. This can either be the full path like "C:\full\path\to\texture.png" or a short path like "config\fancymenu\texture.png", which always starts in the ".minecraft" folder. The image should be inside "config/fancymenu". **Valid image types are PNG and JPEG/JPG.** | path = textures/mytexture.jpg |
 | x           | The horizontal texture position                                                                                  | No        | Moves the texture to the given position on its horizontal axis.                                                                                                                                                                              | x = 100                       |
 | y           | The vertical texture position                                                                                    | No        | Moves the texture to the given position on its vertical axis.                                                                                                                                                                                | y = -230                      |
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the texture by the given value.                                                                                                                                                                                                       | orientation = mid-centered    |
