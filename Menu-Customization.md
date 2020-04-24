@@ -91,6 +91,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 ## Action types and its variables
 
 ### animatebackground
+Add an [animation](https://github.com/Keksuccino/FancyMenu/wiki/Animations) as menu background.
 
 | Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
 |-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
@@ -98,12 +99,14 @@ If two files contain the same `action` for the same object, the `action` of the 
 | replayanimation | true, false         | No        | If the animation should replay every time the menu opens. | replayanimation = false |
 
 ### texturizebackground
+Add a static image as menu background.
 
 | Variable | Assignable value(s) | Mandatory | Description               | Examples                |
 |----------|---------------------|-----------|---------------------------|-------------------------|
 | path     | The image path.     | Yes       | Specifies the image path. | path = images/image.jpg |
 
 ### addaudio
+Add audio to menus which will start playing when the menu loads.
 
 | Variable | Assignable value(s) | Mandatory | Description                                                 | Examples                  |
 |----------|---------------------|-----------|-------------------------------------------------------------|---------------------------|
@@ -111,6 +114,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | loop     | true/false          | No        | If the audio should be looped or not.                       | loop = true               |
 
 ### addbutton
+Add a custom button to a menu and use it to send messages/commands or to open links.
 
 | Variable     | Assignable value(s)  | Mandatory   | Description                                                                                                                                          | Examples                  |
 |--------------|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
@@ -119,12 +123,14 @@ If two files contain the same `action` for the same object, the `action` of the 
 | value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
 
 ### hidebutton
+Hide one of the menu's default buttons.
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 
 ### renamebutton
+Rename one of the menu's default buttons.
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
@@ -132,6 +138,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | value      | The new button label | Yes       | The new button label which overrides the old one.                                                                                                     | value = Cool Button                              |
 
 ### resizebutton
+Resize one of the menu's default buttons.
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
@@ -140,6 +147,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | height     | The new button height | No        | Changes the height of a button.                                                                                                                       | height = 20                                      |
 
 ### movebutton
+Change the position of one of the menu's default buttons.
 
 | Variable    | Assignable value(s)                                                                                                        | Mandatory | Description                                                                                                                                           | Examples                                         |
 |-------------|----------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
@@ -149,6 +157,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | orientation | original, top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the button by the given `orientation` value.                                                                                                   | orientation = top-centered                       |
 
 ### addtext
+Add text to a menu.
 
 | Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                | Examples                         |
 |-------------|------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------|----------------------------------|
@@ -161,6 +170,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | shadow      | true, false                                                                                                      | No        | If your text should have a visible shadow or not.                                                                          | shadow = false                   |
 
 ### addtexture
+Add an image to a menu.
 
 | Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                                                                                                                                  | Examples                      |
 |-------------|------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
@@ -172,6 +182,7 @@ If two files contain the same `action` for the same object, the `action` of the 
 | height      | The texture height                                                                                               | No        | The height of your texture. This can be any value, but stretching a small texture too much makes it blurred.                                                                                                                                 | height = 100                  |
 
 ### addanimation
+Add an animation to a menu.
 
 | Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                                                       | Examples                 |
 |-------------|------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
