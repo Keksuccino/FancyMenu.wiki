@@ -1,0 +1,9 @@
+## List of Incompatible Mods
+
+The following mods are known as incompatible with FancyMenu.
+
+If you’ve found an incompatible mod which isn’t already in the list, please report it to me.
+
+**Incompatible Mods:**
+
+- [Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)
