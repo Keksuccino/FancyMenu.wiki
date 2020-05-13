@@ -2,7 +2,7 @@
 
 The menu customization system allows you to customize nearly every menu in the game, even menus from other mods!
 
-> **NOTE:** You can now use the [Layout Creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) to customize menus as easy as never before!
+> **NOTE:** You can now use the [layout creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) to customize menus as easy as never before!
 
 ## Getting started
 
@@ -114,12 +114,12 @@ Add audio to menus which will start playing when the menu loads.
 | loop     | true/false          | No        | If the audio should be looped or not.                       | loop = true               |
 
 ### addbutton
-Add a custom button to a menu and use it to send messages/commands or to open links.
+Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons) to a menu and use it to send messages, open links and much more!<br>
 
 | Variable     | Assignable value(s)  | Mandatory   | Description                                                                                                                                          | Examples                  |
 |--------------|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
 | label        | The button label.    | Yes (but..) | The label can't be empty, but a single space is enough.                                                                                              | label = My button         |
-| buttonaction | openlink/sendmessage | Yes         | Specifies what the button should do when clicked. (Tip: "sendmessage" can also be used to send commands!)                                            | buttonaction = openlink   |
+| buttonaction | The [buttonaction](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#button-actions) | Yes         | Specifies what the button should do when clicked.                                            | buttonaction = openlink   |
 | value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
 | backgroundnormal  | Path to texture     | No (Yes, if "backgroundhovered" is used) | Sets a custom button background texture for the normal (not hovered) button state. | backgroundnormal = path/to/texture.png  |
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
