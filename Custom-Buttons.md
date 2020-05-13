@@ -1,7 +1,7 @@
 ## About
 
 You can create custom buttons for menus and specify what they do.<br>
-There are some very useful button actions you can attach to them to let them open links, join servers, sending commands and much more!
+There are some very useful button actions you can attach to it to let it open links, join servers, sending commands and much more!
 
 ## Creating Custom Buttons
 
