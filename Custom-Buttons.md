@@ -5,6 +5,9 @@ There are some very useful button actions you can attach to them to let them ope
 
 ## Creating Custom Buttons
 
+> **NOTE:** You can create custom buttons in the layout creator if you don't want to write everything on your own!
+<br>
+
 To create a custom button, you have to create a [customization file](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) first!
 
 In your customization file, create a new customization section for the [`addbutton`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#addbutton) customization action.
@@ -42,3 +45,45 @@ Send a message or a command to the chat.
 | Value needed? | Value content       | Examples                                               |
 |---------------|---------------------|--------------------------------------------------------|
 | Yes           | The message/command | value = Hi everyone! :)<br>----<br>value = /time set 0 |
+
+### quitgame
+Quit minecraft.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| No            | /             | /        |
+
+### joinserver
+Join a minecraft server.
+
+| Value needed? | Value content | Examples                                                   |
+|---------------|---------------|------------------------------------------------------------|
+| Yes           | The server IP | value = 127.0.0.1:25565<br>----<br>value = play.hivemc.com |
+
+### loadworld
+Load a minecraft world (from the client's playable minecraft worlds).
+
+| Value needed? | Value content         | Examples                                       |
+|---------------|-----------------------|------------------------------------------------|
+| Yes           | The world folder name | value = My World<br>----<br>value = cool_world |
+
+### openfile
+Open a file or folder.
+
+| Value needed? | Value content               | Examples                                                    |
+|---------------|-----------------------------|-------------------------------------------------------------|
+| Yes           | The path to the file/folder | value = mydata/info.txt<br>----<br>value = images/minecraft |
+
+### prevbackground
+Switch to the previous menu background animation.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| No            | /             | /        |
+
+### nextbackground
+Switch to the next menu background animation.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| No            | /             | /        |
