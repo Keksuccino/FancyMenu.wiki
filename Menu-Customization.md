@@ -20,24 +20,26 @@ After you created a new customization file, you can start to fill it with stuff!
 
 The basic layout of every menu customization file should be:
 
-`type = menu`
+```
+type = menu
 
-`customization-meta {`<br>
-  `identifier = the.identifier.of.your.menu`<br>
-  `renderorder = background`<br>
-  `requiredmods = optifine, chisel`<br>
-`}`
+customization-meta {
+  identifier = the.identifier.of.your.menu
+  renderorder = background
+  requiredmods = optifine, chisel
+}
 
-`customization {`<br>
-  `action = the_action_type`<br>
-  `variable = some_value`<br>
-  `other_variable = some_other_value`<br>
-`}`
+customization {
+  action = the_action_type
+  variable = some_value
+  other_variable = some_other_value
+}
 
-`customization {`<br>
-  `action = another_action_type`<br>
-  `variable = some_value`<br>
-`}`
+customization {
+  action = another_action_type
+  variable = some_value
+}
+```
 
 On top of every customization file has to be its `type`. For now, there's only one type (`menu`).
 
@@ -71,15 +73,17 @@ Other customization variables in sections can variate. They depend on the `actio
 
 A functional section to add a texture to a menu can look like this:
 
-`customization {`<br>
-  `action = addtexture`<br>
-  `path = mytextures/custom_texture.jpg`<br>
-  `orientation = top-centered`<br>
-  `width = 200`<br>
-  `height = 200`<br>
-  `x = -100`<br>
-  `y = 20`<br>
-`}`
+```
+customization {
+  action = addtexture
+  path = mytextures/custom_texture.jpg
+  orientation = top-centered
+  width = 200
+  height = 200
+  x = -100
+  y = 20
+}
+```
 
 Customization sections are shortable and it's not needed to add every possible variable for an `action` to every section, if not needed.<br>
 Many variables have default values, like `width` and `height` for textures or `scale` for textlines.
