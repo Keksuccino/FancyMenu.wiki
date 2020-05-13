@@ -81,7 +81,7 @@ A functional section to add a texture to a menu can look like this:
   `y = 20`<br>
 `}`
 
-Customization sections are shortable and its not needed to add every possible variable for an `action` to every section, if not needed.<br>
+Customization sections are shortable and it's not needed to add every possible variable for an `action` to every section, if not needed.<br>
 Many variables have default values, like `width` and `height` for textures or `scale` for textlines.
 
 You can add as many customization sections to one file as you want and the best thing is, customization files are stackable, so you can split actions for the same menu type to multiple files.<br>
@@ -121,6 +121,14 @@ Add a custom button to a menu and use it to send messages/commands or to open li
 | label        | The button label.    | Yes (but..) | The label can't be empty, but a single space is enough.                                                                                              | label = My button         |
 | buttonaction | openlink/sendmessage | Yes         | Specifies what the button should do when clicked. (Tip: "sendmessage" can also be used to send commands!)                                            | buttonaction = openlink   |
 | value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
+
+### clickbutton
+Automatically click default menu buttons X times when the menu gets loaded.
+
+| Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                                                                                                      | Examples                                                   |
+|------------|---------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| clicks     | Number of clicks    | Yes       | The number of clicks to do when the menu gets loaded.                                                                                                                                                                            | clicks = 2                                                 |
 
 ### hidebutton
 Hide one of the menu's default buttons.
