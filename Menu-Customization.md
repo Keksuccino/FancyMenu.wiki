@@ -91,12 +91,12 @@ If two files contain the same `action` for the same object, the `action` of the 
 ## Action types and its variables
 
 ### animatebackground
-Add an [animation](https://github.com/Keksuccino/FancyMenu/wiki/Animations) as menu background.
+Add [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations) as menu background.
 
 | Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
 |-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
-| name            | The animation name. | Yes       | The name you gave your animation in its properties.               | name = someanimation    |
-| replayanimation | true, false         | No        | If the animation should replay every time the menu opens. | replayanimation = false |
+| name            | The animation name(s). | Yes       | The names you gave your animation in its properties. If you want to add multiple animations, separate the names by commas.             | name = someanimation<br>----<br>name = someanimation, anotheranimation   |
+| random | true/false         | No        | If the animations should randomly change everytime the menu gets loaded. (Only if more than one animation is defined) | random = true |
 
 ### texturizebackground
 Add a static image as menu background.
@@ -118,9 +118,9 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 
 | Variable     | Assignable value(s)  | Mandatory   | Description                                                                                                                                          | Examples                  |
 |--------------|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
-| label        | The button label.    | Yes (but..) | The label can't be empty, but a single space is enough.                                                                                              | label = My button         |
+| label        | The button label.    | No | The label of the button.                                                                                              | label = My Button         |
 | buttonaction | The [buttonaction](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#button-actions) | Yes         | Specifies what the button should do when clicked.                                            | buttonaction = openlink   |
-| value        | The button action content.   | Yes         | The content which will be used by the button action. May be not needed for specific actions. | value = https://google.de |
+| value        | The button action content.   | Not for every button action, but for some of them.        | The content which will be used by the button action. May be not needed for specific actions. | value = https://google.de |
 | backgroundnormal  | Path to texture     | No (Yes, if "backgroundhovered" is used) | Sets a custom button background texture for the normal (not hovered) button state. | backgroundnormal = path/to/texture.png  |
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
 
