@@ -38,5 +38,6 @@ You can find the _.minecraft_ folder by searching for "%appdata%" in the windows
 
 | Variable           | Default | Assignable values   | Description                                                                                                                                    |
 |--------------------|---------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| gameintroanimation | [empty] | The animation name. | Specify an animation (by the name you gave the animation in its properties) which should play as intro before the main menu is displayed. (Like all the cool games out there) |
+| gameintroanimation | [empty] | The animation name. | Specify an animation (by the name you gave the animation in its properties) which should play as intro before the main menu is displayed. (Like all the cool games out there) |--------------------|---------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| loadingscreendarkmode | false | true/false | Enables the loadingscreen darkmode. **ONLY FOR MC 1.14 AND 1.15!** |
 
