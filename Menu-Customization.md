@@ -95,8 +95,8 @@ Add [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations) as men
 
 | Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
 |-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
-| name            | The animation name(s). | Yes       | The names you gave your animation in its properties. If you want to add multiple animations, separate the names by commas.             | name = someanimation<br>----<br>name = someanimation, anotheranimation   |
-| random | true/false         | No        | If the animations should randomly change everytime the menu gets loaded. (Only if more than one animation is defined) | random = true |
+| name            | The animation name(s). | Yes       | The name you gave your animation in its properties. If you want to add multiple animations, separate the names by commas.             | name = someanimation<br>----<br>name = someanimation, anotheranimation   |
+| random | true/false         | No        | If the animations should randomly switch between each other every time the menu gets loaded. (Only if more than one animation is defined) | random = true |
 
 ### texturizebackground
 Add a static image as menu background.
