@@ -5,7 +5,7 @@ There are some very useful button actions you can attach to them to let them ope
 
 ## Creating Custom Buttons
 
-> **NOTE:** You can create custom buttons in the layout creator if you don't want to write everything on your own!
+> **NOTE:** You can create custom buttons in the [layout creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) if you don't want to write everything on your own!
 <br>
 
 To create a custom button, you have to create a [customization file](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) first!
@@ -65,7 +65,7 @@ Load a minecraft world (from the client's playable minecraft worlds).
 
 | Value needed? | Value content         | Examples                                       |
 |---------------|-----------------------|------------------------------------------------|
-| Yes           | The world folder name | value = My World<br>----<br>value = cool_world |
+| Yes           | The world **folder** name | value = My World<br>----<br>value = cool_world |
 
 ### openfile
 Open a file or folder.
