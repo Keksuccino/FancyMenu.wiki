@@ -122,6 +122,15 @@ Add a custom button to a menu and use it to send messages/commands or to open li
 | buttonaction | openlink/sendmessage | Yes         | Specifies what the button should do when clicked. (Tip: "sendmessage" can also be used to send commands!)                                            | buttonaction = openlink   |
 | value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
 
+### setbuttontexture
+Customize the background texture of DEFAULT (not custom) buttons.
+
+| Variable          | Assignable value(s) | Mandatory | Description                                                                                                                                                                                                                      | Examples                                                   |
+|-------------------|---------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| identifier        | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| backgroundnormal  | Path to texture     | Yes       | The normal button background (not hovered).                                                                                                                                                                                      | backgroundnormal = path/to/texture.png                     |
+| backgroundhovered | Path to texture     | Yes       | The hovered button background (mouse over button).                                                                                                                                                                               | backgroundhovered = path/to/texture.png                    |
+
 ### clickbutton
 Automatically click default menu buttons X times when the menu gets loaded.
 
