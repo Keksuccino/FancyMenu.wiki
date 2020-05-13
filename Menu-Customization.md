@@ -120,7 +120,7 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 |--------------|----------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
 | label        | The button label.    | Yes (but..) | The label can't be empty, but a single space is enough.                                                                                              | label = My button         |
 | buttonaction | The [buttonaction](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#button-actions) | Yes         | Specifies what the button should do when clicked.                                            | buttonaction = openlink   |
-| value        | The button "body".   | Yes         | This value is used for both action types (openlink and sendmessage). Thats either the link you want to open or the message/command you want to send. | value = https://google.de |
+| value        | The button action content.   | Yes         | The content which will be used by the button action. May be not needed for specific actions. | value = https://google.de |
 | backgroundnormal  | Path to texture     | No (Yes, if "backgroundhovered" is used) | Sets a custom button background texture for the normal (not hovered) button state. | backgroundnormal = path/to/texture.png  |
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
 
