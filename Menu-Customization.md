@@ -249,7 +249,7 @@ You can use mathematical expressions to calculate `width`, `height`, `x` and `y`
 
 To make position and size calculation useful, there are two variables to get the current width and height of the menu/minecraft window. These are `%guiwidth%` and `%guiheight%`.
 
-It's recommended to use the `top-left` orientation to manually calculate positions because then, the x- and y-origin is in the top-left corner of the window, which makes calculations much easier.
+It's recommended to use the `top-left` orientation to manually calculate positions, because then, the x- and y-origin is in the top-left corner of the window, which makes calculations much easier.
 
 A working customization section to manually centralize an image could look like this:
 ```
