@@ -245,7 +245,7 @@ Add an animation to a menu.
 
 > **NOTE**: This feature is NOT included in the layout creator.
 
-You can use mathematical expressions to calculate width, height, x and y values of customization actions.
+You can use mathematical expressions to calculate `width`, `height`, `x` and `y` values of customization actions.
 
 To make position and size calculation useful, there are two variables to get the current width and height of the menu/minecraft window. These are `%guiwidth%` and `%guiheight%`.
 
