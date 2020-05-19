@@ -71,7 +71,7 @@ Customization sections always contains an `action` variable like `movebutton` to
 
 Other customization variables in sections can variate. They depend on the `action` type you choose for your section and can be everything (e.g. `name` or `orientation`).
 
-A functional section to add a texture to a menu can look like this:
+A working customization section to add a texture to a menu can look like this:
 
 ```
 customization {
@@ -266,7 +266,7 @@ customization {
 
 ## Apply customizations without restarting the game
 
-All changed made to customization files can be applied without restarting the game!
+All changes made to customization files can be applied without restarting the game!
 
 You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
 
