@@ -192,6 +192,19 @@ Add text to a menu.
 | centered    | true, false                                                                                                      | No        | If your text should be centered or not.                                                                                    | centered = true                  |
 | shadow      | true, false                                                                                                      | No        | If your text should have a visible shadow or not.                                                                          | shadow = false                   |
 
+### addwebtext
+Add web text from an URL to your menu.
+
+| Variable | Assignable values(s) | Mandatory | Description | Examples |
+|-------------|------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| url | The text url | Yes | The url, starting with HTTP/HTTPS, to the (plain-)text. Automatically converts GitHub and Pastebin links to plaintext. Markdown-like headline formatting included (# [your textline], ## ["], ### ["], #### ["]). | url = https://mywebsite.com/changelog |
+| x | The horizontal text position | No | Moves the text to the given position on its horizontal axis. | x = 20 |
+| y | The vertial text position | No | Moves the text to the given position on its vertical axis. | y = -100 |
+| orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No | Aligns the text by the given orientation. | orientation = bottom-left |
+| scale | The text scale | No | The text scale. Minecraft has a default text scale of 1.0, so a value of 2.0 would double its scale and 0.5 would half it. | scale = 0.4 |
+| shadow | true/false | No | If your text should have a visible shadow or not. | shadow = true |
+| multiline | true/false | No | If the system should only display the first line of text or all lines. | multiline = true |
+
 ### addtexture
 Add an image to a menu.
 
@@ -203,6 +216,18 @@ Add an image to a menu.
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the texture by the given value.                                                                                                                                                                                                       | orientation = mid-centered    |
 | width       | The texture width                                                                                                | No        | The width of your texture. This can be any value, but stretching a small texture too much makes it blurred.                                                                                                                                  | width = 100                   |
 | height      | The texture height                                                                                               | No        | The height of your texture. This can be any value, but stretching a small texture too much makes it blurred.                                                                                                                                 | height = 100                  |
+
+### addwebtexture
+Add an web image to a menu by its URL.
+
+| Variable | Assignable values(s) | Mandatory | Description | Examples |
+|-------------|------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| url | The image url | Yes | The url, starting with HTTP/HTTPS, to the image. Supported images types are JPG/JPEG and PNG. | url = https://mywebsite.com/image.jpg |
+| x | The horizontal image position | No | Moves the texture to the given position on its horizontal axis. | x = 20 |
+| y | The vertial image position | No | Moves the texture to the given position on its vertical axis. | y = -100 |
+| orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No | Aligns the texture by the given orientation. | orientation = top-left |
+| width | The image width | No | The width of your texture. This can be any value, but stretching a small texture too much makes it blurred. | width = 150 |
+| height | The image height | No | The height of your texture. This can be any value, but stretching a small texture too much makes it blurred. | height = 30 |
 
 ### addanimation
 Add an animation to a menu.
