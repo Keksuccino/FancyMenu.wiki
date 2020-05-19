@@ -241,6 +241,28 @@ Add an animation to a menu.
 | width       | The animation width                                                                                              | No        | The width of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties.  | width = 50               |
 | height      | The animation height                                                                                             | No        | The height of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties. | height = 50              |
 
+## Using math expressions to calculate positions and sizes
+
+> **NOTE**: This feature is NOT included in the layout creator.
+
+You can use mathematical expressions to calculate width, height, x and y values of customization actions.
+
+To make position and size calculation useful, there are two variables to get the current width and height of the menu/minecraft window. These are `%guiwidth%` and `%guiheight%`.
+
+It's recommended to use the `top-left` orientation to manually calculate positions because then, the x- and y-origin is in the top-left corner of the window, which makes calculations much easier.
+
+A working customization section to manually centralize an image could look like this:
+```
+customization {
+  action = addtexture
+  path = images/myimage.png
+  orientation = top-left
+  width = 100
+  height = 100
+  x = (%guiwidth% / 2) - 50
+  y = (%guiheight% / 2) - 50
+}
+```
 
 ## Apply customizations without restarting the game
 
