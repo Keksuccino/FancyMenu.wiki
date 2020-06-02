@@ -153,7 +153,7 @@ Hide one of the menu's default buttons.
 | identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 
 ### renamebutton
-Rename one of the menu's default buttons.
+Change the label of one of the menu's default buttons.
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
