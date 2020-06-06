@@ -108,6 +108,7 @@ Add a static image as menu background.
 | Variable | Assignable value(s) | Mandatory | Description               | Examples                |
 |----------|---------------------|-----------|---------------------------|-------------------------|
 | path     | The image path.     | Yes       | Specifies the image path. The image should be inside "config/fancymenu". | path = images/image.jpg |
+| panorama | true/false | No       | If the image is a panoramic image or not. Panoramic images will slowly move from one side to the other. | panorama = true |
 
 ### addaudio
 Add audio to menus which will start playing when the menu loads.
@@ -152,7 +153,23 @@ Hide one of the menu's default buttons.
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 
-### renamebutton
+### sethoverlabel
+Change labels of default buttons when they are hovered.
+
+| Variable | Assignable value(s) | Mandatory | Description | Examples |
+|-|-|-|-|-|
+| identifier | Button key or id | Yes | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| label | The hover label | Yes | The label which should be displayed when the button is hovered. | label = A New Button Label |
+
+### addhoversound
+Add a short sound to default buttons which will be played when the button is getting hovered.
+
+| Variable | Assignable value(s) | Mandatory | Description | Examples |
+|-|-|-|-|-|
+| identifier | Button key or id | Yes | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| path | The sound path | Yes | The path to the hover sound. **Only WAV files are supported!** | path = sounds/mysound.wav |
+
+### setbuttonlabel
 Change the label of one of the menu's default buttons.
 
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
