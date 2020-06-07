@@ -8,7 +8,7 @@ The config.txt file is located in _.minecraft/config/fancymenu/config.txt_.<br>
 <br>
 You can find the _.minecraft_ folder by searching for "%appdata%" in the windows search bar and clicking on the first result.
 
-## Categorys and its Variables
+## Categories and its Variables
 
 ### Customization
 
