@@ -22,7 +22,7 @@ Valid file types for frames are **PNG** and **JPEG/JPG**.
 
 ## Animation Intros
 
-If you want to play some "intro" frames before the main animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like how you've put your animation frames in the "animation" folder). Intros only play ONE single time at the beginning of an animation, even if the animation is in loop mode. You can replay the intro everytime the animation gets reloaded by adding `replayanimation = true` to your animation properties file.
+If you want to play some "intro" frames before the actual animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like how you've put your animation frames in the "animation" folder). Intros only play ONE single time at the beginning of an animation, even if the animation is in loop mode. You can replay the intro everytime the animation gets reloaded by adding `replayanimation = true` to your animation properties file.
 
 
 ## Adding Audio
