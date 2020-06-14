@@ -2,7 +2,7 @@
 
 The menu customization system allows you to customize nearly every menu in the game, even menus from other mods!
 
-> **NOTE:** You can now use the [layout creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) to customize menus as easy as never before!
+> **NOTE:** You can now use the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-editor) to customize menus as easy as never before!
 
 ## Getting started
 
@@ -289,6 +289,6 @@ You only need to click on the "Reload" button, located in the top right of suppo
 
 > **NOTE:** This feature also applys changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration), but you still have to restart your game to load new [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations).
 
-## Using the Layout Creator
+## Using the Layout Editor
 
 If you don't want to write customization files on your own, just let a fancy GUI do the work for you! You can find the Layout Creator by clicking on the "Create Layout" button in the top-right corner of menus, if you have customization buttons enabled in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration)!
