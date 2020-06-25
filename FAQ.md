@@ -28,7 +28,7 @@ That's great! If you have an idea for FancyMenu, please [open a feature request]
 ### Where can I share my cool menu with the community?
 You can share your creations in [r/fancymenu](https://www.reddit.com/r/FancyMenu/) or via [discord](https://discord.gg/UzmeWkD)!
 
-### Will you backport the mod to MC 1.11 and lower or add support for MC 1.13?
+### Will you backport the mod to MC 1.11 and lower and/or add support for MC 1.13?
 No, sorry.<br>
 There are other mods like FancyMenu for older versions of the game you can use as alternative.
 
