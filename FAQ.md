@@ -10,6 +10,9 @@ FancyMenu is a forge-based minecraft mod to [customize](https://github.com/Keksu
 ### How to get rid of the customization buttons at the top of menus?
 You can toggle its visibility by pressing **CTRL + C** (by default; changeable in settings) or by changing "showcustomizationbuttons" in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) to "false".
 
+### Resizing the minecraft window destroys my layout!
+You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
+
 ### Will you port FancyMenu to Fabric?
 Not at the moment, sorry.<br>
 Maybe at some point in the future, but for now it's forge-exclusive.
@@ -34,5 +37,3 @@ No, sorry.<br>
 There are other mods like FancyMenu for older versions of the game you can use as alternative.
 
 Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
-
-### 
