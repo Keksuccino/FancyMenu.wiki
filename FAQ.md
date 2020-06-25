@@ -13,10 +13,6 @@ You can toggle its visibility by pressing **CTRL + C** (by default; changeable i
 ### Resizing the minecraft window destroys my layout!
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
 
-### Will you port FancyMenu to Fabric?
-Not at the moment, sorry.<br>
-Maybe at some point in the future, but for now it's forge-exclusive.
-
 ### How can I customize menus?
 If you're new to FancyMenu, please take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/). It will help you to understand how FancyMenu works and how to make your menus awesome!
 
@@ -37,3 +33,7 @@ No, sorry.<br>
 There are other mods like FancyMenu for older versions of the game you can use as alternative.
 
 Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
+
+### Will you port FancyMenu to Fabric?
+Not at the moment, sorry.<br>
+Maybe at some point in the future, but for now it's forge-exclusive.
