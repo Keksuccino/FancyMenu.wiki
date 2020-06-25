@@ -1,0 +1,38 @@
+## About
+Here you can find frequently asked questions about FancyMenu.<br>
+Please read this before asking anything.
+
+## Frequently Asked Questions
+
+### What is FancyMenu?
+FancyMenu is a forge-based minecraft mod to [customize](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) the look and feel of menus in the game, including adding new elements to menus.
+
+### How to get rid of the customization buttons at the top of menus?
+You can toggle its visibility by pressing **CTRL + C** (by default; changeable in settings) or by changing "showcustomizationbuttons" in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) to "false".
+
+### Will you port FancyMenu to Fabric?
+Not at the moment, sorry.<br>
+Maybe at some point in the future, but for now it's forge-exclusive.
+
+### How can I customize menus?
+If you're new to FancyMenu, please take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/). It will help you to understand how FancyMenu works and how to make your menus awesome!
+
+### What's a good place to ask for help about FancyMenu?
+I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best to help you with your problem!
+
+### The mod is crashing my game! What's wrong?
+I'm sorry to hear that! I always try to make FancyMenu as stable as possible, but if you encounter an error or crash, please [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with detailed informations about what happened and I will give my best to help you and fix the bug!
+
+### I have a nice idea, how can I suggest it to you?
+That's great! If you have an idea for FancyMenu, please [open a feature request](https://github.com/Keksuccino/FancyMenu/issues)!
+
+### Where can I share my cool menu with the community?
+You can share your creations in [r/fancymenu](https://www.reddit.com/r/FancyMenu/) or via [discord](https://discord.gg/UzmeWkD)!
+
+### Will you backport the mod to MC 1.11 and lower or add support for MC 1.13?
+No, sorry.<br>
+There are other mods like FancyMenu for older versions of the game you can use as alternative.
+
+Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
+
+### 
