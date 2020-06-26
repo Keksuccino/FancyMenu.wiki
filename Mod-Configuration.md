@@ -46,6 +46,6 @@ You can find the _.minecraft_ folder by searching for "%appdata%" in the windows
 
 | Variable | Default | Assignable values | Description |
 |-|-|-|-|
-| enablesystemtray | true | true/false | If the system tray icon should be active or not. A restart is needed after changing this value. **If this option is deactivated, it's not possible to use the file chooser in the layout creator.** |
+| enablesystemtray | true | true/false | ONLY AVAILABLE ON WINDOWS! If the system tray icon should be active or not. A restart is needed after changing this value. |
 | enablehotkeys | true | true/false | If FancyMenu's hotkeys should be enabled or not. A restart is needed after changing this value. Disabling this option will completely remove the FancyMenu section from minecraft's controls menu. |
 | playmenumusic | true | true/false | Enable or disable the default minecraft menu music. |
