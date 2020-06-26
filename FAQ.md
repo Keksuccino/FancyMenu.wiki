@@ -10,7 +10,7 @@ FancyMenu is a forge-based minecraft mod to [customize](https://github.com/Keksu
 ### How to get rid of the customization buttons at the top of menus?
 You can toggle its visibility by pressing **CTRL + C** (by default; changeable in settings) or by changing "showcustomizationbuttons" in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) to "false".
 
-### Resizing the minecraft window destroys my layout!
+### Resizing the minecraft window destroys my layout, what can I do?
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
 
 ### How can I customize menus?
