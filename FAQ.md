@@ -37,3 +37,7 @@ Maintaining so much versions and keeping its features synchronized with each oth
 ### Will you port FancyMenu to Fabric?
 Not at the moment, sorry.<br>
 **Maybe** at some point in the future, but for now it's forge-exclusive.
+
+### Why I can't remove the mojang copyright text in the main menu?
+I will not touch copyright notices for obvious reasons.<br>
+Yes, it would be nice to be able to remove/change this text too, but that's a total no-go for me.
