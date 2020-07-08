@@ -30,7 +30,7 @@ You can share your creations in [r/fancymenu](https://www.reddit.com/r/FancyMenu
 
 ### Will you backport the mod to MC 1.11 and lower and/or add support for MC 1.13?
 No, sorry.<br>
-There are other mods like FancyMenu for older versions of the game you can use as alternative.
+There are other mods like FancyMenu for older versions of the game you can use as an alternative.
 
 Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
 
@@ -43,4 +43,4 @@ I will not touch copyright notices for obvious reasons.<br>
 Yes, it would be nice to be able to remove/change this text too, but that's a total no-go for me.
 
 ### The menu I want to edit doesn’t show my customizations, what’s wrong?
-If customizations or config options does not affect a menu, it is possible that a mod is overriding the specific menu, which could make it incompatible with FancyMenu. In that case, check the menu identifier of the menu (you can find it by clicking on the "Menu Info" button) and open a bug report with your problem. Please include the menu identifier in your report. Thank you!
+If customizations or config options does not affect a menu, it is possible that a mod is overriding the specific menu, which could make it incompatible with FancyMenu. In that case, check the menu identifier of the menu (you can find it by clicking on the "Menu Info" button) and [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with your problem. Please include the menu identifier in your report. Thank you!
