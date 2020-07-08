@@ -38,6 +38,9 @@ Maintaining so much versions and keeping its features synchronized with each oth
 Not at the moment, sorry.<br>
 **Maybe** at some point in the future, but for now it's forge-exclusive.
 
-### Why I can't remove the mojang copyright text in the main menu?
+### Why isn’t it possible to remove the mojang copyright text in the main menu?
 I will not touch copyright notices for obvious reasons.<br>
 Yes, it would be nice to be able to remove/change this text too, but that's a total no-go for me.
+
+### The menu I want to edit doesn’t show my customizations, what’s wrong?
+If customizations or config options does not affect a menu, it is possible that a mod is overriding the specific menu, which could make it incompatible with FancyMenu. In that case, check the menu identifier of the menu (you can find it by clicking on the "Menu Info" button) and open a bug report with your problem. Please include the menu identifier in your report. Thank you!
