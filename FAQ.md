@@ -46,3 +46,7 @@ Yes, it would be nice to be able to remove/change this text too, but that's a to
 
 ### The menu I want to edit doesn’t show my customizations, what’s wrong?
 If customizations or config options does not affect a menu, it is possible that a mod is overriding the specific menu, which could make it incompatible with FancyMenu. In that case, check the menu identifier of the menu (you can find it by clicking on the "Menu Info" button) and [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with your problem. Please include the menu identifier in your report. Thank you!
+
+### Where can I check if my other mods are compatible with FancyMenu?
+There is a [list of incompatible mods](https://github.com/Keksuccino/FancyMenu/wiki/Incompatibility-List) in the wiki you can check out!<br>
+Of course, this list is not completed, but it's a good start to find why something is not working as expected!
