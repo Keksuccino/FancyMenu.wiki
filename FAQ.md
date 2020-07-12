@@ -22,7 +22,12 @@ I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best t
 ### The mod is crashing my game! What's wrong?
 I'm sorry to hear that! I always try to make FancyMenu as stable as possible, but if you encounter an error or crash, please [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with detailed informations about what happened and I will give my best to help you and fix the bug!
 
+- **If using other mods:**<br>
 One of your other mods could be incompatible with FancyMenu, so please don't forge to check out the [list of incompatible mods](https://github.com/Keksuccino/FancyMenu/wiki/Incompatibility-List) too!
+
+- **If playing on Linux:**<br>
+Certain linux distos may have problems with the file chooser feature of the layout creator and causing the game to crash at startup.<br>
+If that's the case, try to enable the "safemode" config option by setting it to "true".
 
 ### I have a nice idea, how can I suggest it to you?
 That's great! If you have an idea for FancyMenu, please [open a feature request](https://github.com/Keksuccino/FancyMenu/issues)!
