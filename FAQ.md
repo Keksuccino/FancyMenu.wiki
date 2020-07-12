@@ -16,6 +16,12 @@ You're probably using different/wrong orientations for your elements. Always use
 ### How can I customize menus?
 If you're new to FancyMenu, please take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/). It will help you to understand how FancyMenu works and how to make your menus awesome!
 
+### Can I use FancyMenu in my modpack?
+Yes! You can use FancyMenu without any special requirements!
+
+**If using the mod in a pack, don't forget to enable the "safemode" config option before releasing it!**<br>
+This maximizes the compatibility with some linux distros and other operating systems.
+
 ### What's a good place to ask for help about FancyMenu?
 I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best to help you with your problem!
 
