@@ -110,6 +110,13 @@ Add a static image as menu background.
 | path     | The image path.     | Yes       | Specifies the image path. The image should be inside "config/fancymenu". | path = images/image.jpg |
 | panorama | true/false | No       | If the image is a panoramic image or not. Panoramic images will slowly move from one side to the other. | panorama = true |
 
+### overridemenu
+Override a menu with a [custom GUI](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).
+
+| Variable | Assignable value(s) | Mandatory | Description | Examples |
+|-|-|-|-|-|
+| identifier | The custom GUI identifier | Yes | The identifier of the custom GUI you want to override the menu with. | identifier = mycoolmenu |
+
 ### addaudio
 Add audio to menus which will start playing when the menu loads.
 
@@ -152,6 +159,14 @@ Hide one of the menu's default buttons.
 | Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+
+### hidebuttonfor
+Delay the appearance of one of the menu's default buttons.
+
+| Variable   | Assignable value(s) | Mandatory | Description                                                                                                                                           | Examples                                         |
+|------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| seconds | Delay in seconds   | Yes       | The delay in seconds until the button gets visible. Decimal values are supported! | seconds = 1<br>----<br>seconds = 0.4 |
 
 ### sethoverlabel
 Change labels of default buttons when they are hovered.
