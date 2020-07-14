@@ -39,7 +39,7 @@ If you don't know how to find the .minecraft folder, please take a look at [this
 | Variable           | Default | Assignable values   | Description                                                                                                                                    |
 |--------------------|---------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | gameintroanimation | [empty] | The animation name. | Specify an animation (by the name you gave the animation in its properties) which should play as intro before the main menu is displayed. (Like all the cool games out there) |--------------------|---------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| loadingscreendarkmode | false | true/false | Enables the loadingscreen darkmode. **ONLY FOR MC 1.14 AND 1.15!** |
+| loadingscreendarkmode | false | true/false | Enables the loadingscreen darkmode. **ONLY FOR MC 1.14 AND UP!** |
 | showanimationloadingstatus | true | true/false | When enabled, the animation loading screen will show detailed information about the loading process. |
 | allowgameintroskip | true | true/false | If the user can skip the game intro by pressing SPACE or not. |
 | customgameintroskiptext | [EMPTY] | Custom skip text. | Set a custom skip text. |
