@@ -94,4 +94,4 @@ Open one of your [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Cust
 
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
-| No            | The custom GUI identifier | value = mycoolmenu |
+| Yes           | The custom GUI identifier | value = mycoolmenu |
