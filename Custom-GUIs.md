@@ -43,6 +43,6 @@ There are two ways to display custom GUIs.
 
 The first one is using the [`opencustomgui`](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#opencustomgui) button action of [custom buttons](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons).
 
-The second one is overriding an existing menu with your custom GUI by using the [`overridemenu`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#overridemenu) customization action!
+The second one is overriding an existing menu with your custom GUI by using the [`overridemenu`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#overridemenu) customization action.
 
 > **NOTE**: You can force-close custom GUIs by clicking on the "Customize" button in the top-right corner of menus to open the dropdown menu and clicking on "Close GUI" to leave this GUI, even if you've set `allowesc` to `false`.
