@@ -5,9 +5,9 @@ As of v1.4, FancyMenu supports creating custom GUIs, displaying them by clicking
 
 > **NOTE**: You can create custom GUIs ingame by clicking on the "Customize" button in the top-right corner of menus to open the dropdown menu and clicking on "Create Custom GUI".
 
-- To create a custom GUI, navigate to FancyMenu's GUI directory at ".minecraft/config/fancymenu/customguis". 
+To create a custom GUI, navigate to FancyMenu's GUI directory at ".minecraft/config/fancymenu/customguis". 
 
-- Create a new **TXT** file in this directory, name it as you want and open it.<br>
+Create a new **TXT** file in this directory, name it as you want and open it.<br>
 This file is your GUI base.<br>
 Here you can define important basic variables for your GUI.
 
@@ -27,7 +27,7 @@ title = My Cool Menu
 allowesc = false
 ```
 
-- After preparing your custom GUI base, just click on the "Reload" button in the top-right corner of menus and the new GUI will be loaded without restarting the game!
+After preparing your custom GUI base, just click on the "Reload" button in the top-right corner of menus and the new GUI will be loaded without restarting the game!
 
 ## Customizing Custom GUIs
 Custom GUIs can be filled with content just like you customize normal minecraft menus!
