@@ -135,6 +135,7 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 | value        | The button action content.   | Not for every button action, but for some of them.        | The content which will be used by the button action. May be not needed for specific actions. | value = https://google.de |
 | backgroundnormal  | Path to texture     | No (Yes, if "backgroundhovered" is used) | Sets a custom button background texture for the normal (not hovered) button state. | backgroundnormal = path/to/texture.png  |
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
+| hideforseconds | Delay in seconds    | No | Delay the appearance of a button. Decimal values are supported! | hideforseconds = 2<br>----<br>hideforseconds = 0.3 |
 
 ### setbuttontexture
 Customize the background texture of DEFAULT (not custom) buttons.
