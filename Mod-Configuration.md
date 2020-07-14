@@ -4,7 +4,7 @@ FancyMenu's config is filled with various options to customize the behaviour of 
 
 ## Where to Find the Config
 
-The config.txt file is located at _.minecraft/config/fancymenu/config.txt_.<br>
+The config.txt file is located at ".minecraft/config/fancymenu/config.txt".<br>
 <br>
 You can find the _.minecraft_ folder by searching for "%appdata%" in the windows search bar and clicking on the first result.
 
