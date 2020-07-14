@@ -34,7 +34,7 @@ After preparing your custom GUI base, just click on the "Reload" button in the t
 ## Adding Content to Custom GUIs
 Custom GUIs can be filled with content just like you customize normal minecraft menus!
 
-Just [create a customization file](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) for your GUI and use its `identifier` as menu identifier!
+Just [create a customization file](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) for your GUI and use its `identifier` as menu identifier.
 
 > **NOTE**: You can edit custom GUIs ingame with the layout creator!
 
