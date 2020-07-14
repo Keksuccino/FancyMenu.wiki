@@ -22,6 +22,7 @@ customization {
   value = https://google.com
   backgroundnormal = textures/mytexture.png
   backgroundhovered = textures/mytexture2.png
+  hideforseconds = 2.6
 }
 ```
 
@@ -87,3 +88,10 @@ Switch to the next menu background animation.
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
 | No            | /             | /        |
+
+### opencustomgui
+Open one of your [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| No            | The custom GUI identifier | value = mycoolmenu |
