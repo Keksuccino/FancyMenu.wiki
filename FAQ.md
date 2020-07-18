@@ -16,9 +16,6 @@ If you're new to FancyMenu, please take a look at the [wiki](https://github.com/
 ### Can I use FancyMenu in my modpack?
 Yes! You can use FancyMenu without any special requirements!
 
-**If using the mod in a pack, don't forget to enable the "safemode" config option before releasing it!**<br>
-This maximizes the compatibility with some linux distros and other operating systems.
-
 ### Resizing the minecraft window or changing the scale destroys my layout, what can I do?
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
 
@@ -30,10 +27,6 @@ I'm sorry to hear that! I always try to make FancyMenu as stable as possible, bu
 
 - **If using other mods:**<br>
 One of your other mods could be incompatible with FancyMenu, so please don't forge to check out the [list of incompatible mods](https://github.com/Keksuccino/FancyMenu/wiki/Incompatibility-List) too!
-
-- **If playing on Linux:**<br>
-Certain linux distos may have problems with the file chooser feature of the layout creator and causing the game to crash at startup.<br>
-If that's the case, try to enable the "safemode" config option by setting it to "true".
 
 ### I have a nice idea, how can I suggest it to you?
 That's great! If you have an idea for FancyMenu, please [open a feature request](https://github.com/Keksuccino/FancyMenu/issues)!
