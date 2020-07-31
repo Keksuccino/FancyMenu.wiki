@@ -19,6 +19,8 @@ Yes! You can use FancyMenu without any special requirements!
 ### Resizing the minecraft window or changing the scale destroys my layout, what can I do?
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
 
+So if you want to, let's say, have all buttons centered in the middle of the screen with always the same space between each other, the best orientation for all of these buttons would be the "mid-centered" orientation. (All buttons need to have this orientation!)
+
 ### What's a good place to ask for help about FancyMenu?
 I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best to help you with your problem!
 
