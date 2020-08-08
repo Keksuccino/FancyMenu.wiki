@@ -59,3 +59,5 @@ Of course, this list is not completed, but it's a good start to find why somethi
 
 ### Why can't I customize buttons of Optifine menus?
 Optifine menus are not fully supported by FancyMenu. You can use all customization actions on these menus, but button modifications are disabled because this would break the menu's functionality.
+
+This also includes the video settings menu when Optifine is installed, because Optifine overrides this menu.
