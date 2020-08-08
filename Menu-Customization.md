@@ -138,6 +138,7 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 | backgroundnormal  | Path to texture     | No (Yes, if "backgroundhovered" is used) | Sets a custom button background texture for the normal (not hovered) button state. | backgroundnormal = path/to/texture.png  |
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
 | hideforseconds | Delay in seconds    | No | Delay the appearance of a button. Decimal values are supported! | hideforseconds = 2<br>----<br>hideforseconds = 0.3 |
+| delayonlyfirsttime | true/false    | No | If the button's appearance should only be delayed the first time it gets loaded or everytime. | delayonlyfirsttime = true |
 
 ### setbuttontexture
 Customize the background texture of DEFAULT (not custom) buttons.
@@ -170,6 +171,7 @@ Delay the appearance of one of the menu's default buttons.
 |------------|---------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | identifier | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 | seconds | Delay in seconds   | Yes       | The delay in seconds until the button gets visible. Decimal values are supported! | seconds = 1<br>----<br>seconds = 0.4 |
+| onlyfirsttime | true/false    | No | If the button's appearance should be delayed only the first time it gets loaded or everytime. | onlyfirsttime = true |
 
 ### sethoverlabel
 Change labels of default buttons when they are hovered.
