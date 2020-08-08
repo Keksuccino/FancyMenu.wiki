@@ -50,12 +50,14 @@ There are several variables you can put into this section:<br>
 | Variable         | Assignable value(s)                 | Mandatory | Description                                                                                                                       | Examples                            |
 |------------------|-------------------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
 | identifier       | The menu identifier.                | Yes       | The identifier of the mod you want to customize. You can find it by clicking on the "Menu Info" in the top-left corner of a menu. | identifier = the.menu.identifier    |
-| renderorder      | background/foreground               | No        | Specifies if all customizations of this file should be rendered behind or on top of all default objects in the menu.               | renderorder = background            |
+| renderorder      | background/foreground               | No        | Specifies if all customizations of this file should be rendered behind or on top of all default objects in the menu.              | renderorder = background            |
 | minimummcversion | The minimum minecraft version.      | No        | If you want to limit your file to specific Minecraft versions, use this.                                                          | minimummcversion = 1.14.4           |
 | maximummcversion | The maximum Minecraft version.      | No        | "                                                                                                                                 | maximummcversion = 1.15             |
 | minimumfmversion | The minimum FancyMenu version.      | No        | If you want to limit your file to specific FancyMenu versions, use this.                                                          | minimumfmversion = 1.0              |
 | maximumfmversion | The maximum FancyMenu version.      | No        | "                                                                                                                                 | maximumfmversion = 1.0.2            |
 | requiredmods     | Required mods, separated by commas. | No        | Specify mods which have to be loaded for the customization file to work. You have to use the mod's mod-id here.                   | requiredmods = amodid, anothermodid |
+| biggerthan       | The minimum window size.            | No        | Can be used to activate/load a layout only if the window size is **bigger** than the specified value.                             | biggerthan = 300x200                |
+| smallerthan      | The maximum window size.            | No        | Can be used to activate/load a layout only if the window size is **smaller** than the specified value.                            | smallerthan = 1000x800              |
 
 The most important of all these is the `identifier` variable.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
