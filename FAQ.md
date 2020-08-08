@@ -13,6 +13,9 @@ You can toggle its visibility by pressing **CTRL + C** (by default; changeable i
 ### How can I customize menus?
 If you're new to FancyMenu, please take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/). It will help you to understand how FancyMenu works and how to make your menus awesome!
 
+### What does term X mean?
+If you don't know what's the meaning of one of FancyMenu's special terms, you can check out the [FancyMenu Slang](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang) page.
+
 ### Can I use FancyMenu in my modpack?
 Yes! You can use FancyMenu without any special requirements!
 
