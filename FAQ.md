@@ -56,3 +56,6 @@ If customizations or config options does not affect a menu, it is possible that 
 ### Where can I check if my other mods are compatible with FancyMenu?
 There is a [list of incompatible mods](https://github.com/Keksuccino/FancyMenu/wiki/Incompatibility-List) in the wiki you can check out!<br>
 Of course, this list is not completed, but it's a good start to find why something is not working as expected!
+
+### Why can't I customize buttons of Optifine menus?
+Optifine menus are not fully supported by FancyMenu. You can use all customization actions on these menus, but button modifications are disabled because this would break the menu's functionality.
