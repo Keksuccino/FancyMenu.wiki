@@ -48,7 +48,8 @@ Not at the moment, sorry.<br>
 
 ### Why isn’t it possible to remove the mojang copyright text in the main menu?
 I will not touch copyright notices for obvious reasons.<br>
-Yes, it would be nice to be able to remove/change this text too, but that's a total no-go for me.
+
+You can change its position via the [mod config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration#mainmenu), but it's not possible to remove it.
 
 ### The menu I want to edit doesn’t show my customizations, what’s wrong?
 If customizations or config options does not affect a menu, it is possible that a mod is overriding the specific menu, which could make it incompatible with FancyMenu. In that case, check the menu identifier of the menu (you can find it by clicking on the "Menu Info" button) and [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with your problem. Please include the menu identifier in your report. Thank you!
