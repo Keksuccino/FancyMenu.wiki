@@ -13,8 +13,10 @@ If you don't know how to find the .minecraft folder, please take a look at [this
 ### Customization
 
 | Variable                 | Default | Assignable values | Description                                                                                                         |
-|--------------------------|---------|-------------------|---------------------------------------------------------------------------------------------------------------------|
+|-|-|-|-|
 | showcustomizationbuttons | true    | true/false        | Shows FancyMenu's customization buttons (Button Info, Menu Info, Reload) on top of every supported menu. |
+| softmode                 | false   | true/false        | Maximizes mod compatibility by disabling background customization support for scrollable menus like the singleplayer and multiplayer menus. |
+| legacybuttonids          | false   | true/false        | Enables the old button ID system. **NOT RECOMMENDED!** |
 
 ### Mainmenu
 
