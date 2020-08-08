@@ -95,3 +95,10 @@ Open one of your [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Cust
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
 | Yes           | The custom GUI identifier | value = mycoolmenu |
+
+### opengui
+Open an existing GUI by its menu identifier.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The menu identifier (Get it by clicking on the "Menu Info" button in menus) | value = the.menu.identifier |
