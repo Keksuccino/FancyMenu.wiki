@@ -62,7 +62,7 @@ There are several variables you can put into this section:<br>
 The most important of all these is the `identifier` variable.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
 For example, the identifier for the main menu in Minecraft 1.15.2 is `net.minecraft.client.gui.screen.MainMenuScreen`.<br>
-The menu identifier can be found by clicking on "Menu Info", located at the top-left of supported menus, if not disabled in the config.<br>
+The menu identifier can be found by clicking on "Menu Info". This button can be found in the top-right "Customization" dropdown menu of supported menus, if not disabled in the config.<br>
 
 > **NOTE:** The identifier for the same type of menu is NOT always the same for different versions of Minecraft and mods you want to customize!<br>
 
