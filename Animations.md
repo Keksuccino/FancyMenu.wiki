@@ -35,14 +35,16 @@ After you prepared your animation folder with a properties.txt file, a folder na
 
 The basic layout of every animation properties file should be:
 
-`name = friendly_mushroom`<br>
-`loop = true`<br>
-`fps = 24`<br>
-`width = 1920`<br>
-`height = 1080`<br>
-`x = 0`<br>
-`y = 0`<br>
-`replayintro = true`<br>
+```
+name = friendly_mushroom
+loop = true
+fps = 24
+width = 1920
+height = 1080
+x = 0
+y = 0
+replayintro = true
+```
 
 All animation variables are used in the above example.
 
