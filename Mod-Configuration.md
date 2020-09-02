@@ -27,7 +27,7 @@ If you don't know how to find the .minecraft folder, please take a look at [this
 | hiderealmsnotifications | false   | true/false           | Hides the notification indicators shown at the left side of the "Realms" button.                     |
 | showmainmenufooter      | true    | true/false           | Shows the text footer (Discover more..) added by FancyMenu in the main menu.                         |
 | hideforgenotifications  | false   | true/false           | Hides all forge notifications like the beta warning or the forge update notification.                |
-| copyrightposition       | bottom-right | top-left, top-centered, top-right, bottom-left, bottom-centered, bottom-right | Sets the position of the copyright notification. |
+| copyrightposition       | bottom-right | top-left, top-centered, top-right, bottom-left, bottom-centered, bottom-right | Sets the position of the copyright notice. |
 
 ### Mainmenu Splash
 
