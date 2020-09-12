@@ -280,7 +280,7 @@ Add an animation to a menu.
 
 ## Using math expressions to calculate positions and sizes
 
-> **NOTE**: This feature is NOT included in the layout creator.
+> **NOTE**: This feature is NOT included in the layout editor.
 
 You can use mathematical expressions to calculate `width`, `height`, `x` and `y` values of customization actions.
 
