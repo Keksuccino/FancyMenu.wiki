@@ -2,7 +2,7 @@
 
 The menu customization system allows you to customize nearly every menu in the game, even menus from other mods!
 
-> **NOTE:** This documentation page is focused on **manually** creating layouts for menus. If you don't want to do this, you can use the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-editor) to edit menus ingame with a GUI, like you know it from all the fancy editing softwares out there.
+> **NOTE:** This documentation page is focused on **manually** creating layouts for menus. If you don't want to do this, you can use the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang#layout-editor--layout-creator) to edit menus ingame with a GUI, like you know it from all the fancy editing softwares out there.
 
 ## Getting started
 
@@ -329,7 +329,3 @@ All changes made to customization files can be applied without restarting the ga
 You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
 
 > **NOTE:** This feature also applies changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration), but you still have to restart your game to load new [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations).
-
-## Using the Layout Editor
-
-If you don't want to write customization files on your own, just let a fancy GUI do the work for you! You can find the Layout Creator by clicking on the "Create Layout" button in the top-right corner of menus, if you have customization buttons enabled in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration)!
