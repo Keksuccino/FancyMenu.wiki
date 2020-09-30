@@ -167,4 +167,4 @@ Mute or unmute background audio added by FancyMenu.
 
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
-| Yes           | true/false to mute or unmute the audio. | value = true |
+| Yes           | true/false (to mute or unmute the audio) | value = true |
