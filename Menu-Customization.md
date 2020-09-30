@@ -326,6 +326,4 @@ customization {
 
 All changes made to customization files can be applied without restarting the game!
 
-You only need to click on the "Reload" button, located in the top right of supported menus (if not disabled in the config) and all changes you made to your customization files will be loaded.
-
-> **NOTE:** This feature also applies changes made to the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration), but you still have to restart your game to load new [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations).
+You only need to click on the [Reload button](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#the-reload-button) and all changes you made to your customization files will be loaded.
