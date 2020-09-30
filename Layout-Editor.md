@@ -69,12 +69,21 @@ Your object will then be moved to the origin point of your choosen orientation, 
 It depends on its orientation how an object will act when resizing the window. You can easily test this by resizing the layout editor window.
 
 If your object should always be near the bottom-right area of the menu, you should choose the `bottom-right` orientation for this object.<br>
-If your object should be centered in the middle of the screen, try the `mid-centered` orientation.
+If it should be centered in the middle of the screen, try the `mid-centered` orientation.
 
 The best way to understand the real behavior of orientations is by trying out different orientations for objects and resize the window.
 
+## Handling Stacked Objects
+Sometimes, multiple objects will be on the same position, making it impossible to reach the object in the background.
+
+Every object in the layout editor has its own layer. You will not really recognize this, until you need it.
+
+By rightclicking an object stack and clicking on the **Choose Layer** button, you will be able to choose between every object at the position of your mouse.
+
+![](https://s12.directupload.net/images/200930/gy75amq7.png)
+
 ## Shortcuts
-The layout editor has some very useful and well known shortcuts to quickly navigate in it.
+The layout editor has some very useful and well known shortcuts to quickly navigate through it.
 
 ### CTRL + ALT + Z
 This shortcut will **undo** the last thing you've changed in the layout.
