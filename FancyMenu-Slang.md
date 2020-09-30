@@ -11,7 +11,7 @@ For example, when you move a button, hide another one and save these customizati
 ### Customization File
 Customization files are files that contain all important informations for a layout.
 These files will be automatically generated when using the layout editor.
-You can [manually edit these files or completely create one](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) on your own, by opening it with a stadard text editor.
+You can [manually edit these files or completely create one](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) on your own, by opening it with a normal text editor.
 
 ### Layout Editor | Layout Creator
 The layout editor, previously known as "layout creator", is a fully functional GUI to create and edit your minecraft menus.
