@@ -6,7 +6,7 @@ All of these features are reachable by using the small menu in the upper-right c
 ![Customization Helper](https://s12.directupload.net/images/200930/6uzluqbp.png)
 
 ## The Reload Button
-This button reloads the currently displayed menu to apply changes made to customization files (layouts).<bt>
+This button reloads the currently displayed menu to apply changes made to customization files (layouts).<br>
 It also reloads the mod config (allowing you to change config settings without restarting the game), updates button scripts and more.
 
 ## Using the Customization Helper
