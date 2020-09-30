@@ -1,5 +1,5 @@
 ## About
-As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by clicking a button or overriding game menus.
+As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by clicking a button or overriding game menus with them.
 
 ## Creating a Custom GUI
 
