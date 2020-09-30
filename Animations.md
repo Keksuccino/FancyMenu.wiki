@@ -11,7 +11,7 @@ Every animation has to be in its own folder located at `.minecraft/config/fancym
 
 To make an animation gets recognized as this by the system, it needs to have a properties file located in its home directory. So if you've named your animation folder "myanimation", the properties file should be located at `.minecraft/config/fancymenu/animations/myanimation/properties.txt`.<br>
 **This file always needs to be named `properties.txt`!**<br>
-For now, we will only create the blank properties file and moving on to the next step.
+For now, we will only create the blank properties file and move on to the next step.
 
 The actual animation part comes now. There are to ways to get FancyMenu play your animation.
 
