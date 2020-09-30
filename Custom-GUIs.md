@@ -1,9 +1,9 @@
 ## About
 As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by clicking a button or overriding game menus with them.
 
-## Creating a Custom GUI
+> **NOTE**: This documentation page is focused on **manually** creating custom GUIs. If you don't want to do this, you can create a custom GUI ingame by clicking on the "Customization" button in the top-right corner of menus and click on "Create GUI".
 
-> **NOTE**: You can create custom GUIs ingame by clicking on the "Customization" button in the top-right corner of menus, to open the dropdown menu and click on "Create GUI".
+## Creating a Custom GUI
 
 <br>
 
