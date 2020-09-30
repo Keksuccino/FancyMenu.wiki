@@ -65,7 +65,7 @@ y = 0
 replayintro = true
 ```
 
-All animation variables are used in the above example.
+All available animation variables are used in the above example.
 
 The most important variable of this file is the `name` variable.<br>
 This is the name of your animation. You need this to **identify your animation** in the [customization system](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) and other things.
