@@ -1,7 +1,7 @@
 ## About
 The layout editor is a fully functional GUI editor, modded into Minecraft, allowing you to edit menu screens like you would edit an image in the image editor of your choice.
 
-It imitates its big editor siblings in many things like hotkeys and menu design.
+It imitates its big editor siblings in many things like shortcuts and menu design.
 
 <img src="https://s12.directupload.net/images/200930/axoovroi.png" alt="" width="700" height="421">
 
@@ -56,3 +56,37 @@ The object options can be reached by rightclicking any visible object in your la
 Every type of object has different object options, allowing you to customize and delete the object.
 
 ![](https://s12.directupload.net/images/200930/e3b9rwsv.png)
+
+## Understanding Object Orientations
+Every object in your layout has an orientation.<br>
+By default, this is always the `top-left` orientation for all objects you've added to a layout and always the `original` orientation for vanilla (and mod) buttons that were already part of the menu.
+
+You can change the orientation of an object by rightclicking the object and clicking on "Set Orientation".
+
+![](https://s12.directupload.net/images/200930/abg5qc5l.png)
+
+Your object will then be moved to the origin point of your choosen orientation, which shows you from where its position will be calculated.<br>
+It depends on its orientation how an object will act when resizing the window. You can easily test this by resizing the layout editor window.
+
+If your object should always be near the bottom-right area of the menu, you should choose the `bottom-right` orientation for this object.<br>
+If your object should be centered in the middle of the screen, try the `mid-centered` orientation.
+
+The best way to understand the real behavior of orientations is by trying out different orientations for objects and resize the window.
+
+## Shortcuts
+The layout editor has some very useful and well known shortcuts to quickly navigate in it.
+
+### CTRL + ALT + Z
+This shortcut will **undo** the last thing you've changed in the layout.
+
+### CTRL + ALT + Y
+This shortcut will **redo** the last step if you've previously used the **CTRL + ALT + Z** shortcut.
+
+### DEL
+When an object is focused, you can press **DEL** to quickly delete the object.
+
+### Arrow Keys
+You can move focused objects by using the arrow keys.
+
+### SHIFT-Click
+When pressing **SHIFT** while resizing an object, it will be resized by its aspect ratio.
