@@ -44,6 +44,8 @@ Same as with individual frames, but instead of creating an `intro` folder, name 
 
 ## Adding Audio
 
+> **NOTE:** This is an optional step and not needed for the animation to work.
+
 You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an `audio` folder in the home directory of your animation and put your **WAV** sound files in it! The audio file for the main animation have to be named `mainaudio.wav` and the audio for the intro `introaudio.wav`. Always keep in mind that **only WAV files are supported**.
 
 ## Setting up the animation
