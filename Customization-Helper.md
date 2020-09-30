@@ -5,6 +5,10 @@ All of these features are reachable by using the small menu in the upper-right c
 
 ![Customization Helper](https://s12.directupload.net/images/200930/6uzluqbp.png)
 
+## The Reload Button
+This button reloads the currently displayed menu to apply changes made to customization files (layouts).<bt>
+It also reloads the mod config (allowing you to change config settings without restarting the game), updates button scripts and more.
+
 ## Using the Customization Helper
 The "Customization" button is a dropdown-menu containing many features to manage and customize your menu screens, allows you to create [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs) and much more!
 
