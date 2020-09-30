@@ -149,7 +149,7 @@ Open an existing GUI by its menu identifier.
 
 ### reloadmenu
 Reload the current menu along with reloading customization files, the mod config, button scripts and more.<br>
-This action is similar to the "Reload" button in the top-right corner of supported menus.
+This action is similar to clicking the "Reload" button in the top-right corner of supported menus.
 
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
