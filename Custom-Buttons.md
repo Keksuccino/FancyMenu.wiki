@@ -162,3 +162,9 @@ Run a [button script](https://github.com/Keksuccino/FancyMenu/wiki/Button-Script
 |---------------|---------------|----------|
 | Yes           | The file name of your script, without the file extension. | value = myscript |
 
+### mutebackgroundsounds
+Mute or unmute background audio added by FancyMenu.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | true/false to mute or unmute the audio. | value = true |
