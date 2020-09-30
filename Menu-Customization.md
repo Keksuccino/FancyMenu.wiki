@@ -56,8 +56,10 @@ There are several variables you can put into this section:<br>
 | minimumfmversion | The minimum FancyMenu version.      | No        | If you want to limit your file to specific FancyMenu versions, use this.                                                          | minimumfmversion = 1.0              |
 | maximumfmversion | The maximum FancyMenu version.      | No        | "                                                                                                                                 | maximumfmversion = 1.0.2            |
 | requiredmods     | Required mods, separated by commas. | No        | Specify mods which have to be loaded for the customization file to work. You have to use the mod's mod-id here.                   | requiredmods = amodid, anothermodid |
-| biggerthan       | The minimum window size.            | No        | Can be used to activate/load a layout only if the window size is **bigger** than the specified value.                             | biggerthan = 300x200                |
-| smallerthan      | The maximum window size.            | No        | Can be used to activate/load a layout only if the window size is **smaller** than the specified value.                            | smallerthan = 1000x800              |
+| biggerthanwidth | The minimum window width. | No | Can be used to activate/load the layout only if the window **width** is **bigger** than the specified value. | biggerthanwidth = 1000 |
+| biggerthanheight | The minimum window height. | No | Can be used to activate/load the layout only if the window **height** is **bigger** than the specified value. | biggerthanheight = 800 |
+| smallerthanwidth | The maximum window width. | No | Can be used to activate/load the layout only if the window **width** is **smaller** than the specified value. | smallerthanwidth = 600 |
+| smallerthanheight | The maximum window height. | No | Can be used to activate/load the layout only if the window **height** is **smaller** than the specified value. | smallerthanheight = 500 |
 
 The most important of all these is the `identifier` variable.<br>
 This variable specifies the menu type you want to customize by its "menu identifier".<br>
@@ -139,6 +141,8 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 | backgroundhovered | Path to texture     | No (Yes, if "backgroundnormal" is used)  | Sets a custom button background texture for the hovered (mouse over) button state. | backgroundhovered = path/to/texture.png |
 | hideforseconds | Delay in seconds    | No | Delay the appearance of a button. Decimal values are supported! | hideforseconds = 2<br>----<br>hideforseconds = 0.3 |
 | delayonlyfirsttime | true/false    | No | If the button's appearance should only be delayed the first time it gets loaded or everytime. | delayonlyfirsttime = true |
+| onlydisplayin | outgame/singleplayer/multiplayer | No | If the button should only be visible in singleplayer, multiplayer or outgame (when no world is loaded). | onlydisplayin = singleplayer |
+| clicksound | Path to click sound | No | Set a custom click sound to the button. **ONLY WAV FILES ARE SUPPORTED!** | clicksound = path/to/sound.wav |
 
 ### setbuttontexture
 Customize the background texture of DEFAULT (not custom) buttons.
@@ -188,6 +192,14 @@ Add a short sound to default buttons which will be played when the button is get
 |-|-|-|-|-|
 | identifier | Button key or id | Yes | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 | path | The sound path | Yes | The path to the hover sound. **Only WAV files are supported!** | path = sounds/mysound.wav |
+
+### setbuttonclicksound
+Set a custom click sound to a vanilla button.
+
+| Variable | Assignable value(s) | Mandatory | Description | Examples |
+|----------|---------------------|-----------|-------------|----------|
+| identifier | Button key or id | Yes | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| path | Path to click sound | Yes | The path to the click sound file. **ONLY WAV FILES ARE SUPPORTED!** | path = path/to/sound.wav |
 
 ### setbuttonlabel
 Change the label of one of the menu's default buttons.
@@ -243,11 +255,12 @@ Add web text from an URL to your menu.
 | multiline | true/false | No | If the system should only display the first line of text or all lines. | multiline = true |
 
 ### addtexture
-Add an image to a menu.
+Add an image to a menu.<br>
+As of version 1.5, this action supports GIF files, but using large GIFs with too many frames will cause the game and the GIF to lag when playing for the first time.
 
 | Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                                                                                                                                  | Examples                      |
 |-------------|------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| path        | The texture path                                                                                                 | Yes       | The path of your image. This can either be the full path like "C:\full\path\to\texture.png" or a short path like "config\fancymenu\texture.png", which always starts in the ".minecraft" folder. The image should be inside "config/fancymenu". **Valid image types are PNG and JPEG/JPG.** | path = textures/mytexture.jpg |
+| path        | The texture path                                                                                                 | Yes       | The path of your image. This can either be the full path like "C:\full\path\to\texture.png" or a short path like "config\fancymenu\texture.png", which always starts in the ".minecraft" folder. The image should be inside "config/fancymenu". **Valid image types are PNG, JPEG/JPG and GIF.** | path = textures/mytexture.jpg |
 | x           | The horizontal texture position                                                                                  | No        | Moves the texture to the given position on its horizontal axis.                                                                                                                                                                              | x = 100                       |
 | y           | The vertical texture position                                                                                    | No        | Moves the texture to the given position on its vertical axis.                                                                                                                                                                                | y = -230                      |
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the texture by the given value.                                                                                                                                                                                                       | orientation = mid-centered    |
@@ -277,6 +290,14 @@ Add an animation to a menu.
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the animation by the given value. This will not override its animation properties.                                                                         | orientation = top-right  |
 | width       | The animation width                                                                                              | No        | The width of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties.  | width = 50               |
 | height      | The animation height                                                                                             | No        | The height of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties. | height = 50              |
+
+### setscale
+Force the menu to load with a specific GUI scale.<br>
+**This action is currently not supported by all menus in MC 1.12.X.**
+
+| Variable | Assignable value(s) | Mandatory | Description | Examples |
+|----------|---------------------|-----------|-------------|----------|
+| scale | GUI scale | Yes | The scale to load the menu with. The default scale values for minecraft are 1 for small, 2 for normal and 3 for large. | scale = 1 |
 
 ## Using math expressions to calculate positions and sizes
 
