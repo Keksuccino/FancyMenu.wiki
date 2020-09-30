@@ -27,7 +27,7 @@ When you're done writing your script, just save it to the `buttonscripts` direct
 After you've saved your button script, simply press the "Reload" button in the top-right corner of supported menus to load the new button script into FancyMenu and you're done.
 
 ## Using Button Scripts
-After you're done with writing your script, click on the [Reload button](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#the-reload-button) or restart your game, to load the new button script into the game.
+After you're done writing your script, click on the [Reload button](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#the-reload-button) or restart your game, to load the new button script into the game.
 
 Button scripts can be executed by using the [`runscript`](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#runscript) button action.<br>
 The value for this [button action](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#button-actions) is the script file name **without the file extension**. So if you've named your button script `myscript.txt`, the button action value would be `myscript`.
