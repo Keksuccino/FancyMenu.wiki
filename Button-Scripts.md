@@ -27,7 +27,7 @@ When you're done writing your script, just save it to the `buttonscripts` direct
 After you've saved your button script, simply press the "Reload" button in the top-right corner of supported menus to load the new button script into FancyMenu and you're done.
 
 ## Using Button Scripts
-Button scripts can be executed by using the `runbuttonscript` button action.<br>
+Button scripts can be executed by using the [`runscript`](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#runscript) button action.<br>
 The value for this [button action](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Buttons#button-actions) is the script file name **without the file extension**. So if you've named your button script `myscript.txt`, the button action value would be `myscript`.
 
 > **NOTE**: It's recommended to create layouts with the layout editor. You will then be guided through the whole process of creating objects, like a custom button that executes a button script.
