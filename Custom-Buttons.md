@@ -75,6 +75,50 @@ Open a file or folder.
 |---------------|-----------------------------|-------------------------------------------------------------|
 | Yes           | The path to the file/folder | value = mydata/info.txt<br>----<br>value = images/minecraft |
 
+### movefile
+Move a file to a new path.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The old file path and the new file path, separated by semicolon (';'). | value = path/to/file.txt;new/path/of/file.txt |
+
+### copyfile
+Copy a file.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The path to the file and the path to copy it to, separated by semicolon (';'). | value = path/to/file.txt;copy/to/path/filecopy.txt |
+
+### deletefile
+**Completely** delete a file.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The path to the file. | value = path/to/file.txt |
+
+### renamefile
+Rename a file.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The path to the file and its new name, separated by semicolon (';'). | value = path/to/file.txt;newfilename.txt |
+
+### downloadfile
+Download a file from the web.<br>
+This action runs in the main thread, which means it will cause the game to freeze until it is done.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The URL to the file and the path to save it to, separated by semicolon (';'). | value = https://myhoster.com/archive.zip;path/to/save/archive.zip |
+
+### unpackzip
+Unpack a ZIP file.<br>
+This action runs in the main thread, which means it will cause the game to freeze until it is done.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The path to the ZIP file and the directory to unpack it to, separated by semicolon (';'). | value = path/to/archive.zip;unpack/to/path/ |
+
 ### prevbackground
 Switch to the previous menu background animation.
 
@@ -102,3 +146,19 @@ Open an existing GUI by its menu identifier.
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
 | Yes           | The menu identifier (Get it by clicking on the "Menu Info" button in menus) | value = the.menu.identifier |
+
+### reloadmenu
+Reload the current menu along with reloading customization files, the mod config, button scripts and more.<br>
+This action is similar to the "Reload" button in the top-right corner of supported menus.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| No            | /             | /        |
+
+### runscript
+Run a button script.
+
+| Value needed? | Value content | Examples |
+|---------------|---------------|----------|
+| Yes           | The file name of your script, without the file extension. | value = myscript |
+
