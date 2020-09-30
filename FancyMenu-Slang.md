@@ -17,7 +17,7 @@ You can [manually edit these files or completely create one](https://github.com/
 The layout editor, previously known as "layout creator", is a fully functional GUI to create and edit your minecraft menus.
 No special knowledge is needed, you can think about it like a Paint for minecraft menus.
 
-You can reach the layout editor by clicking on the "Edit Layout" or "Create Layout" button of the dropdown menu in the upper-right corner of menu screens.
+You can reach the layout editor by clicking on the "Edit Layout" or "Create Layout" button of the "Customization" dropdown menu in the upper-right corner of menu screens.
 
 ### Customization Actions
 [Customization actions](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#action-types-and-its-variables) are basically all customizations you can use to modify a menu. For example, when you move a button, you're using the [`movebutton`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#movebutton) customization action.
