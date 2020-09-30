@@ -68,7 +68,8 @@ replayintro = true
 All available animation variables are used in the example above.
 
 The most important variable of this file is the `name` variable.<br>
-This is the name of your animation. You need this to **identify your animation** in the [customization system](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) and other things.
+This is the name of your animation. You need this to **identify your animation** in the [customization system](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) and other things.<br>
+The animation name needs to be **unique**. It is not possible to name two animations the same.
 
 The `loop` variable is used to specify if the animation is looped like a usual GIF or just plays one time and stops at the last frame.<br>
 If `loop` is set to `false`, the last frame of the animation is displayed permanently after it finished playing.
