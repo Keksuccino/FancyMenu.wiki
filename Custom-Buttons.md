@@ -156,7 +156,7 @@ This action is similar to the "Reload" button in the top-right corner of support
 | No            | /             | /        |
 
 ### runscript
-Run a button script.
+Run a [button script](https://github.com/Keksuccino/FancyMenu/wiki/Button-Scripts).
 
 | Value needed? | Value content | Examples |
 |---------------|---------------|----------|
