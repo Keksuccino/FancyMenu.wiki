@@ -53,3 +53,17 @@ You can choose between "soft" and "full" exclusion.
 **Soft exclusion** means, that only the button customization part will be disabled, because this is the part that leads to most of the incompatibility issues with other mods. It could be possible that you just need to soft-exclude the menu of a mod, while still being able to add custom buttons, images and other stuff to it.
 
 **Full exclusion** means, that you completely disable FancyMenu in this menu. Useful for mod menus that are still causing trouble after soft-excluding it. If full exclusion is still not enough to workaround the incompatibility issues, you will need to uninstall either FancyMenu or the other mod.
+
+### Remove Excluded
+This button will open a list will all your currently excluded menus.<br>
+Leftclicking one of these excluded menus will remove the clicked menu from the exclusion system.
+
+![Remove Excluded](https://s12.directupload.net/images/200930/oqy5q9pr.png)
+
+### Override With
+This feature allows you to override the currently displayed menu with one of your [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).<br>
+This menu will be empty if you do not have any [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).
+
+![Override Menu With Custom GUI](https://s12.directupload.net/images/200930/7d3q7sxh.png)
+
+If you have to many [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs) to display all of them in the popup menu, you can use the "Pick By Name" option to manually choose a [custom GUI](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs) by its name.
