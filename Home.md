@@ -1,7 +1,16 @@
-# Welcome to the FancyMenu wiki!
+## Getting started
 
-This wiki is used to document features of the FancyMenu mod.
+First things first, thank you for trying out FancyMenu!
 
-I will try to always keep it up-to-date and user-friendly, but if you find something I forgot or something is unclear, just DM me on [twitter](https://twitter.com/keksuccino) or open an issue report and I will fix it!
+- When you just discovered this mod and you want to understand how to create fancy menus and animations, you should start with some basic stuff like [understanding the ingame settings](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper) FancyMenu adds to the game.
 
-Thank you for your help!
+- If you understand the basics, you may want to check out the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/Layout-Editor) - a fully functional GUI editor to edit your minecraft menus without leaving the game!
+
+- You want to go a bit deeper? You should try out creating your own [animation](https://github.com/Keksuccino/FancyMenu/wiki/Animations) to use as menu background and more!
+
+## The Full Dose
+
+Well, I see, you're a bit special.<br>
+If you want to have full control over what your menu layout does and don't want a mod to do all the work for you, you should check out the pages to [manually write layouts](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization)!
+
+
