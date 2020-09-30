@@ -6,7 +6,7 @@ It imitates its big editor siblings in many things like shortcuts and menu desig
 <img src="https://s12.directupload.net/images/200930/axoovroi.png" alt="" width="700" height="421">
 
 ## Reaching the Layout Editor
-You can reach the layout editor using the [customization helper](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#create-layout).
+You can reach the layout editor by using the [customization helper](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#create-layout).
 
 ## Using the Layout Editor
 Using the layout editor is just as simple as using Paint!
