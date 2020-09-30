@@ -3,10 +3,9 @@
 You can create custom buttons for menus and specify what they do.<br>
 There are some very useful button actions you can attach to it to let it open links, join servers, sending commands and much more!
 
-## Creating Custom Buttons
+> **NOTE:** This documentation page is focused on **manually** creating custom buttons. If you don't want to do this, you can use the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/Layout-Editor) to edit menus ingame with a GUI, like you know it from all the fancy editing softwares out there.
 
-> **NOTE:** You can create custom buttons in the [layout creator](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#using-the-layout-creator) if you don't want to write everything on your own!
-<br>
+## Creating Custom Buttons
 
 To create a custom button, you have to create a [customization file](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) first!
 
