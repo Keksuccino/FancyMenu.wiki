@@ -61,3 +61,11 @@ If you don't know how to find the .minecraft folder, please take a look at [this
 |-|-|-|-|
 | enablehotkeys | true | true/false | If FancyMenu's hotkeys should be enabled or not. A restart is needed after changing this value. Disabling this option will completely remove the FancyMenu section from minecraft's controls menu. |
 | playmenumusic | true | true/false | Enable or disable the default minecraft menu music. |
+| playbackgroundsounds | true | true/false | Enable or disable the menu background sounds added by FancyMenu. |
+
+### Layout Editor
+
+| Variable | Default | Assignable values | Description |
+|-|-|-|-|
+| showundoredocontrols | false | true/false | Enable or disable the undo/redo control buttons in the layout editor. |
+| showvanillamovewarning | true | true/false | Enable or disable the warning notification when trying to move an orientation-less vanilla button in the layout editor. |
