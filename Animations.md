@@ -7,31 +7,48 @@ _Just think of all the memes you could put in menus with this!_
 
 ## Getting started
 
-Every animation has to be in its own folder located at **/.minecraft/config/fancymenu/animations/**.
+Every animation has to be in its own folder located at `.minecraft/config/fancymenu/animations/`.
 
-To make an animation gets recognized as this by the system, it needs to have a properties file located in its root directory. So if you've named your animation folder "myanimation", the properties file should be located at "/config/fancymenu/animations/myanimation/properties.txt".<br>
-**This file always needs to be named "properties.txt"!**
+To make an animation gets recognized as this by the system, it needs to have a properties file located in its home directory. So if you've named your animation folder "myanimation", the properties file should be located at `.minecraft/config/fancymenu/animations/myanimation/properties.txt`.<br>
+**This file always needs to be named `properties.txt`!**<br>
+For now, we will only create the blank properties file and moving on to the next step.
 
-Similar to customization files, the file type of animation property files is "TXT".
+The actual animation part comes now. There are to ways to get FancyMenu play your animation.
 
-All frames of your animation have to be in a folder named "animation" inside your root animation folder (same path as the properties.txt file).<br>
-These frames needs to be named like 1.png, 2.png, 3.png and so on, to get displayed in the correct order.<br>
+### First Way: Using Individual Frame Images
+You can feed FancyMenu with frame images, which means you split your animation to its individual frames, so you have every frame of the animation as individual image.
 
-Valid file types for frames are **PNG** and **JPEG/JPG**.
+All frames of your animation have to be in a folder named `animation` inside the home directory of your animation (same directory as where the `properties.txt` file is located at).<br>
+These frame images **always needs** to be named like `1.png`, `2.png`, `3.png` and so on, using **only numbers as names without any letters**, to get displayed in the correct order.<br>
 
+Valid file types for frame images are **PNG** and **JPEG/JPG**.
+
+### Second Way: Using GIFs
+The faster way to setup animations is to use GIF files. Of course this will be the faster way, but it will probably result in a much higher quality loss too, because GIFs are known for its limited color support and pixel artifacts.
+
+To use a GIF as your animation, just do the same as when creating animations with individual frames, but instead of creating an `animation` folder, you just name your GIF file `animation.gif` and put it to the home directory of your animation (same directory as where the `properties.txt` file is located at).
 
 ## Animation Intros
 
-If you want to play some "intro" frames before the actual animation starts, just create a folder in your root animation directory, name it "intro" and put all your intro frames in it (exactly like how you've put your animation frames in the "animation" folder). Intros only play ONE single time at the beginning of an animation, even if the animation is in loop mode. You can replay the intro everytime the animation gets reloaded by adding `replayintro = true` to your animation properties file.
+> **NOTE:** This is an optional step and not needed for the animation to work.
 
+If you want to add some "intro" frames to your animation, which will be played before the actual main animation starts, you can do it like you did it with the main animation above.<br>
+Intros only play **one** single time at the beginning of an animation. They will not be repeated, even if the animation is in loop mode.<br>
+You can replay the intro everytime the animation gets reloaded (when the animation gets displayed), by adding `replayintro = true` to your animation properties file. Otherwise, it will only play the very first time.
+
+### Using Individual Frames
+Just create a folder in the home directory of your animation, name it `intro` and put all your intro frames in it (exactly like how you've put your frame images in the `animation` folder).
+
+### Using a GIF
+Same as with individual frames, but instead of creating an `intro` folder, name your intro GIF file `intro.gif` and put it to the home directory of your animation.
 
 ## Adding Audio
 
-You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an "audio" folder in your animation root directory and put your WAV sound files in it! The audio file for the main animation must be named "mainaudio.wav" and the audio for the intro must be named "introaudio.wav".
+You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an `audio` folder in the home directory of your animation and put your **WAV** sound files in it! The audio file for the main animation have to be named `mainaudio.wav` and the audio for the intro `introaudio.wav`. Always keep in mind that **only WAV files are supported**.
 
 ## Setting up the animation
 
-After you prepared your animation folder with a properties.txt file, a folder named "animation" (filled with your animation frames) and an optional folder named "intro" with your intro frames (if you want to include one in your animation), you're almost done, but you need to fill your properties.txt file with some important stuff, before your animation is ready.
+After you've prepared your animation folder with a `properties.txt` file and all your animation frames or your animation GIFs, you're almost done, but you still have to fill your blank `properties.txt` file with some important stuff.
 
 The basic layout of every animation properties file should be:
 
@@ -49,9 +66,9 @@ replayintro = true
 All animation variables are used in the above example.
 
 The most important variable of this file is the `name` variable.<br>
-This is the name of your animation. You need this to **identify your animation** in the **customization system** (and maybe other stuff in the future).
+This is the name of your animation. You need this to **identify your animation** in the [customization system](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) and other things.
 
-The `loop` variable is used to specify if the animation is looped like a GIF or just plays one time and stops on the last frame.<br>
+The `loop` variable is used to specify if the animation is looped like a usual GIF or just plays one time and stops at the last frame.<br>
 If `loop` is set to `false`, the last frame of the animation is displayed permanently after it finished playing.
 
 `replayintro` is used to determine if the animation should replay its intro everytime it gets loaded (along with a menu) or if it should only play one time and then never again.
@@ -60,6 +77,6 @@ Other variables like `width` or `fps` are pretty much self-explaining, so I save
 
 ## Using the animation
 
-If you're done with preparing and setting-up your animation, you can use it in the customization system for actions like `animatebackground` or `addanimation`. To identify your animations, use the `name` you specified in your animation properties file.
+If you're done with preparing and setting-up your animation, you can use it in the customization system for actions like [`animatebackground`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#animatebackground) or [`addanimation`](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization#addanimation). To identify your animations, use the `name` you've specified in the `properties.txt` file of your animation.
 
-**NOTE:** Don't forget to **restart your game** after you've edited an animation or added a new one, because animations are only loaded when the game starts.
+**NOTE:** Don't forget to **restart your game** after you've edited an animation or added a new one, because animations are only loaded when the game starts!
