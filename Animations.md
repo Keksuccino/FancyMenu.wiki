@@ -10,7 +10,7 @@ _Just think of all the memes you could put in menus with this!_
 Every animation has to be in its own folder **inside** the animations directory located at `.minecraft/config/fancymenu/animations/`.
 
 To make an animation getting recognized as this by the system, it needs to have a properties file located in its home directory. So if you've named your animation folder "myanimation" (this is your animation home directory), the properties file should be located at `.minecraft/config/fancymenu/animations/myanimation/properties.txt`.<br>
-**This file always needs to be named `properties.txt`!**<br>
+**This file always need to be named `properties.txt`!**<br>
 For now, only create the **blank** properties file and move on to the next step.
 
 The actual animation part comes now. There are two ways to get FancyMenu play your animation.
@@ -19,7 +19,7 @@ The actual animation part comes now. There are two ways to get FancyMenu play yo
 You can feed FancyMenu with frame images, which means you split your animation to its individual frames, so you have every frame of the animation as individual image.
 
 All frames of your animation have to be in a folder named `animation` inside the home directory of your animation (same directory as where the `properties.txt` file is located at).<br>
-These frame images **always needs** to be named like `1.png`, `2.png`, `3.png` and so on, using **only numbers as names without any letters**, to get displayed in the correct order.<br>
+These frame images **always need** to be named like `1.png`, `2.png`, `3.png` and so on, using **only numbers as names without any letters**, to get displayed in the correct order.<br>
 
 Valid file types for frame images are **PNG** and **JPEG/JPG**.
 
