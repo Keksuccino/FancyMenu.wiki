@@ -2,24 +2,33 @@
 
 You can make animations by yourself and display them as menu backgrounds or gif-like animations in menus.
 
-_Just think of all the memes you could put in menus with this!_
+_Just think about all the memes you could put in menus with this!_
 
 
 ## Getting started
 
 Every animation has to be in its own folder **inside** the animations directory located at `.minecraft/config/fancymenu/animations/`.
 
+![](https://s12.directupload.net/images/201006/erlu3zuu.png)
+
 To make an animation getting recognized as this by the system, it needs to have a properties file located in its home directory. So if you've named your animation folder "myanimation" (this is your animation home directory), the properties file should be located at `.minecraft/config/fancymenu/animations/myanimation/properties.txt`.<br>
 **This file always need to be named `properties.txt`!**<br>
 For now, only create the **blank** properties file and move on to the next step.
+
+![](https://s12.directupload.net/images/201006/vithia7r.png)
 
 The actual animation part comes now. There are two ways to get FancyMenu play your animation.
 
 ### First Way: Using Individual Frame Images
 You can feed FancyMenu with frame images, which means you split your animation to its individual frames, so you have every frame of the animation as individual image.
 
-All frames of your animation have to be in a folder named `animation` inside the home directory of your animation (same directory as where the `properties.txt` file is located at).<br>
-These frame images **always need** to be named like `1.png`, `2.png`, `3.png` and so on, using **only numbers as names without any letters**, to get displayed in the correct order.<br>
+All frames of your animation have to be in a folder named `animation` inside the home directory of your animation (same directory as where the `properties.txt` file is located at).
+
+![](https://s12.directupload.net/images/201006/zy6l6v4q.png)
+
+These frame images **always need** to be named like `1.png`, `2.png`, `3.png` and so on, using **only numbers as names without any letters**, to get displayed in the correct order.
+
+![](https://s12.directupload.net/images/201006/r76rtujn.png)
 
 Valid file types for frame images are **PNG** and **JPEG/JPG**.
 
@@ -27,6 +36,8 @@ Valid file types for frame images are **PNG** and **JPEG/JPG**.
 The faster way to setup animations is to use GIF files. Of course this will be the faster way, but it will probably result in a much higher quality loss too, because GIFs are known for its limited color support and pixel artifacts.
 
 To use a GIF as your animation, just do the same as when creating animations with individual frames, but instead of creating an `animation` folder, you just name your GIF file `animation.gif` and put it to the home directory of your animation (same directory as where the `properties.txt` file is located at).
+
+![](https://s12.directupload.net/images/201006/qacodn9t.png)
 
 ## Animation Intros
 
@@ -47,6 +58,8 @@ Same as with individual frames, but instead of creating an `intro` folder, name 
 > **NOTE:** This is an optional step and not needed for the animation to work.
 
 You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an `audio` folder in the home directory of your animation and put your **WAV** sound files in it! The audio file for the main animation have to be named `mainaudio.wav` and the audio for the intro `introaudio.wav`. Always keep in mind that **only WAV files are supported**.
+
+![](https://s12.directupload.net/images/201006/pojq2bfd.png)
 
 ## Setting up the animation
 
