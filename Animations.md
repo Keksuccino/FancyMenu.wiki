@@ -13,7 +13,7 @@ To make an animation getting recognized as this by the system, it needs to have 
 **This file always needs to be named `properties.txt`!**<br>
 For now, only create the **blank** properties file and move on to the next step.
 
-The actual animation part comes now. There are to ways to get FancyMenu play your animation.
+The actual animation part comes now. There are two ways to get FancyMenu play your animation.
 
 ### First Way: Using Individual Frame Images
 You can feed FancyMenu with frame images, which means you split your animation to its individual frames, so you have every frame of the animation as individual image.
