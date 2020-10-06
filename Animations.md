@@ -59,6 +59,8 @@ Same as with individual frames, but instead of creating an `intro` folder, name 
 
 You don't just want a boring animation? Fine! How about **adding some audio** to it? If you want to have audio files played along with your animation, just create an `audio` folder in the home directory of your animation and put your **WAV** sound files in it! The audio file for the main animation have to be named `mainaudio.wav` and the audio for the intro `introaudio.wav`. Always keep in mind that **only WAV files are supported**.
 
+Animation audio files will repeat at the same point your animation get repeated (if the animation is in loop mode). This means, your audio will stop and start again from the beginning when your animation ends. You should only use animation audios for simple sounds like rain, fire and so on. Simple ambient sounds. It is not recommended to use animation audios as background music for menus. You should better add the audio directly to your menu then.
+
 ![](https://s12.directupload.net/images/201006/pojq2bfd.png)
 
 ## Setting up the animation
