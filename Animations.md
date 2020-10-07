@@ -89,6 +89,10 @@ The animation name needs to be **unique**. It is not possible to name two animat
 The `loop` variable is used to specify if the animation is looped like a usual GIF or just plays one time and stops at the last frame.<br>
 If `loop` is set to `false`, the last frame of the animation is displayed permanently after it finished playing.
 
+The `fps` variable defines the "frames per second" of your animation. This means, how much of your animation frames will be played in one second. A smaller number will slow down your animation, a bigger one will speed it up. You should always try to set the correct FPS value for your animation, otherwise it will either play too fast or too slowly.
+
+> **NOTE:** Setting the FPS variable for a GIF animation will do nothing. FancyManu will always use the GIF's original FPS.
+
 `replayintro` is used to determine if the animation should replay its intro everytime it gets loaded (along with a menu) or if it should only play one time and then never again.
 
 Other variables like `width` or `fps` are pretty much self-explaining, so I save you some time and will not write about every single one in detail.
