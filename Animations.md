@@ -95,7 +95,7 @@ The `fps` variable defines the "frames per second" of your animation. This means
 
 `replayintro` is used to determine if the animation should replay its intro everytime it gets loaded (along with a menu) or if it should only play one time and then never again.
 
-Other variables like `width` or `fps` are pretty much self-explaining, so I save you some time and will not write about every single one in detail.
+Other variables like `width` or `height` are pretty much self-explaining, so I save you some time and will not write about every single one in detail.
 
 ## Using the animation
 
