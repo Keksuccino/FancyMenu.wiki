@@ -47,3 +47,5 @@ The `mode` variable can either be `soft` or `full` and is used to set the [exclu
 
 ### Starts With
 The `startswith` variable can be `true` or `false`. When set to `true`, it will exclude every menu with a menu identifier that start with the given identifier from the first line of your section. This is useful to exclude groups of menus that start with the same identifier part (like all menus from a specific mod). When `startswith` is set to `false`, it will only exclude a menu with the exact identifier you defined in the first line.
+
+> **NOTE:** Don't forget to [reload the customization system](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#the-reload-button) after editing the exclusion config.
