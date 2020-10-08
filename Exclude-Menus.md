@@ -19,7 +19,7 @@ If full exclusion is still not enough to fix the incompatibility issues with the
 ## Exclude a Menu
 
 ### Via Customization Helper (Ingame)
-The easiest way to exclude a menu is by using the **Exclude Menu** option in the [customization helper](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper).
+The easiest way to exclude a menu is by using the **[Exclude Menu](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#exclude-menu)** option in the [customization helper](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper).
 
 ### Manually Exclude a Menu
 But in case of a critical mod incompatibility that causes the game to crash when opening a menu, you can try to manually exclude a menu.
