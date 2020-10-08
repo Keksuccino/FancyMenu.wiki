@@ -37,6 +37,7 @@ this.is.a.menu.Identifier {
   startswith = true
 }
 ```
+Exclusion sections always start with `<menu identifier> {` and end with `}`.
 
 ### Menu Identifier
 The text before the `{` is the [menu identifier](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang#menu-identifier) of the menu you want to exclude.
