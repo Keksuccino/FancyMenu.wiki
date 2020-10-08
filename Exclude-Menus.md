@@ -2,7 +2,7 @@
 The menu exclusion system allows you to exclude specific menus (or groups of menus) from FancyMenu's customization system.<br>
 This can be very helpful when you notice that a menu from a mod is acting weird, when FancyMenu is installed, because the two mods aren't fully compatible.
 
-## Understanding the Exclusion Modes
+## Understanding Exclusion Modes
 The exclusion system has two modes to exclude a menu.
 
 ### Soft Exclusion
