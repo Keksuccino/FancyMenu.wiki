@@ -17,7 +17,7 @@ If you're new to FancyMenu, please take a look at the [wiki](https://github.com/
 If you don't know what's the meaning of one of FancyMenu's special terms, you can check out the [FancyMenu Slang](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang) page.
 
 ### Can I use FancyMenu in my modpack?
-Yes! You can use FancyMenu without any special requirements!
+Yes! You can freely use FancyMenu without any special requirements!
 
 ### Resizing the minecraft window or changing the scale destroys my layout, what can I do?
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
@@ -26,6 +26,10 @@ So if you want to, let's say, have all buttons centered in the middle of the scr
 
 ### What's a good place to ask for help about FancyMenu?
 I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best to help you with your problem!
+
+### Menus of another mod are acting weird with FancyMenu installed, what can I do?
+This means, the other mod is not fully compatible with FancyMenu.<br>
+In this case, you will need to [exclude the menus](https://github.com/Keksuccino/FancyMenu/wiki/Exclude-Menus) of this mod from FancyMenu's customization system.
 
 ### The mod is crashing my game! What's wrong?
 I'm sorry to hear that! I always try to make FancyMenu as stable as possible, but if you encounter an error or crash, please [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with detailed informations about what happened and I will give my best to help you and fix the bug!
