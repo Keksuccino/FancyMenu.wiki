@@ -11,4 +11,4 @@ If you’ve found an incompatible mod which isn’t already in the list, please 
 - [Smooth Scrolling Everywhere](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere) (Works if "softmode" is enabled in the FancyMenu config)
 - [Main Menu Scale Mod](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
 - [Terraria Craft](https://www.curseforge.com/minecraft/mc-mods/terraria-craft)
-- [VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix) (Useable, but some users have noticed problems with the VanillaFix crash screen, but this wasn't reproduceable in my tests)
+- [VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix) (Useable, but some users have noticed problems with the VanillaFix crash screen, but I wasn't able to reproduce this)
