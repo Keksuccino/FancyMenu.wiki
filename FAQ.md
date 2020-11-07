@@ -49,10 +49,6 @@ There are other mods like FancyMenu for older versions of the game you can use a
 
 Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
 
-### Will you port FancyMenu to Fabric?
-Not at the moment, sorry.<br>
-**Maybe** at some point in the future, but for now it's forge-exclusive.
-
 ### Why isn’t it possible to remove the mojang copyright text in the main menu?
 I will not touch copyright notices for obvious reasons.<br>
 
