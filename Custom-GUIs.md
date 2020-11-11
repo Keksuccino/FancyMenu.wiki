@@ -4,9 +4,6 @@ As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by c
 > **NOTE**: This documentation page is focused on **manually** creating custom GUIs. If you don't want to do this, you can create a custom GUI ingame by clicking on the "Customization" button in the top-right corner of menus and click on "Create GUI".
 
 ## Creating a Custom GUI
-
-<br>
-
 To manually create a custom GUI, navigate to FancyMenu's GUI directory at ".minecraft/config/fancymenu/customguis". 
 
 Create a new **TXT** file in this directory, name it as you want and open it.<br>
