@@ -56,7 +56,7 @@ This button will open a popup menu containing all [custom GUIs](https://github.c
 Here you can manage your custom GUIs. You can delete unwanted GUIs or open one to customize it with the layout editor.<br>
 It's possible that you have too much GUIs to display in this list. In this case you can use the "Open By Name" and "Delete By Name" buttons at the top of the GUI popup menu.
 
-![Custom GUIs](https://user-images.githubusercontent.com/35544624/98876513-bd93ee80-247e-11eb-94b1-acbe32ef0d16.png)
+![Custom GUIs](https://user-images.githubusercontent.com/35544624/98876632-ffbd3000-247e-11eb-8242-59966c99e266.png)
 
 ### Override With
 This feature allows you to override the currently displayed menu with one of your [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).<br>
