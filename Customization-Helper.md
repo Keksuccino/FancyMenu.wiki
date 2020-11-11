@@ -44,7 +44,7 @@ This button will open the [layout editor](https://github.com/Keksuccino/FancyMen
 ![7](https://user-images.githubusercontent.com/35544624/98875080-c931e600-247b-11eb-9a45-0be88813cdc7.png)
 
 ### Edit Layout
-Just like the "Create Layout" button, this one will open the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang#layout-editor--layout-creator) too and allows you to edit the active layouts for the currently displayed menu.
+Just like the "Create Layout" button, this one will open the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/FancyMenu-Slang#layout-editor--layout-creator) and allows you to edit the active layouts for the currently displayed menu.
 
 ### Create GUI
 This option can be used to create a [custom GUI](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs) base.
