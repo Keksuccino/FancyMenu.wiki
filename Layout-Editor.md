@@ -3,7 +3,7 @@ The layout editor is a fully functional GUI editor, modded into Minecraft, allow
 
 It imitates its big editor siblings in many things like shortcuts and menu design.
 
-<img src="https://s12.directupload.net/images/200930/axoovroi.png" alt="" width="700" height="421">
+<img src="https://user-images.githubusercontent.com/35544624/98874690-077ad580-247b-11eb-9798-f9a2de974bea.png" alt="" width="700" height="421">
 
 ## Reaching the Layout Editor
 You can reach the layout editor by using the [customization helper](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#create-layout).
@@ -17,26 +17,26 @@ When you open the layout editor, you will see a menu containing (mostly) all but
 One of the first things you will see in a new editor screen is the little arrow on the left side of the screen.<br>
 This is the collapsed side menu. You can leftclick this arrow to show the menu.
 
-![Side Menu](https://s12.directupload.net/images/200930/r74vmqfe.png)
+![2](https://user-images.githubusercontent.com/35544624/98874710-12356a80-247b-11eb-8547-c5cb537ee9ac.png)
 
 The **Add** button opens a popup menu with all types of objects you can add to a menu screen.
 
-![](https://s12.directupload.net/images/200930/xfurkwqh.png)
+![3](https://user-images.githubusercontent.com/35544624/98874738-1f525980-247b-11eb-8569-ee34e76b422f.png)
 
 The **Hidden** button contains all your hidden vanilla buttons.<br>
 Leftclicking one of them will make it visible again.
 
-![](https://s12.directupload.net/images/200930/9j44v9d6.png)
+![4](https://user-images.githubusercontent.com/35544624/98874752-26796780-247b-11eb-8ada-46da8d73c522.png)
 
 **Audio** contains all background audio files you've added to the menu.<br>
 Leftclicking one of them allows you to manage it. You can set it to loop-mode mode and delete it.
 
-![](https://s12.directupload.net/images/200930/livhhhs3.png)
+![5](https://user-images.githubusercontent.com/35544624/98874768-2d07df00-247b-11eb-982e-35752e392c37.png)
 
 **Save** will let you save your created layout and **Close** closes the layout editor.<br>
 Both actions needs to be confirmed to prevent you from accidentally closing the editor.
 
-![](https://s12.directupload.net/images/200930/9ei2ydhu.png)
+![6](https://user-images.githubusercontent.com/35544624/98874789-35f8b080-247b-11eb-8917-a90c470652fa.png)
 
 ### Layout Options
 You can reach the layout options by rightclicking the background of the layout editor.
@@ -49,13 +49,13 @@ This will open a popup menu with options to:
 - Set layout requirements like the minimum minecraft version, required mods
 - And more
 
-![](https://s12.directupload.net/images/200930/zfn62xsf.png)
+![7](https://user-images.githubusercontent.com/35544624/98874800-3bee9180-247b-11eb-96b3-fc9c520bf52b.png)
 
 ### Object Options
 The object options can be reached by rightclicking any visible object in your layout.<br>
 Every type of object has different object options, allowing you to customize and delete the object.
 
-![](https://s12.directupload.net/images/200930/e3b9rwsv.png)
+![8](https://user-images.githubusercontent.com/35544624/98874821-44df6300-247b-11eb-92f0-a09c9e65ab68.png)
 
 ## Understanding Object Orientations
 Every object in your layout has an orientation.<br>
@@ -63,7 +63,7 @@ By default, this is always the `top-left` orientation for all objects you've add
 
 You can change the orientation of an object by rightclicking the object and clicking on "Set Orientation".
 
-![](https://s12.directupload.net/images/200930/abg5qc5l.png)
+![9](https://user-images.githubusercontent.com/35544624/98874835-4b6dda80-247b-11eb-9427-7f6a01122e4d.png)
 
 Your object will then be moved to the origin point of your choosen orientation, which shows you from where its position will be calculated.<br>
 It depends on its orientation how an object will act when resizing the window. You can easily test this by resizing the layout editor window.
@@ -80,7 +80,7 @@ Every object in the layout editor has its own layer. You will not really recogni
 
 By rightclicking an object stack and clicking on the **Choose Layer** button, you will be able to choose between every object at the position of your mouse.
 
-![](https://s12.directupload.net/images/200930/gy75amq7.png)
+![10](https://user-images.githubusercontent.com/35544624/98874875-5e80aa80-247b-11eb-9462-02695c9b139b.png)
 
 ## Shortcuts
 The layout editor has some very useful and well known shortcuts to quickly navigate through it.
