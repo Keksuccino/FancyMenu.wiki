@@ -4,7 +4,7 @@ The following mods are known as incompatible with FancyMenu.
 
 If you’ve found an incompatible mod which isn’t already in the list, please report it to me.
 
-**Incompatible Mods:**
+**[FORGE] Incompatible Mods:**
 
 - [Custom Main Menu](https://www.curseforge.com/minecraft/mc-mods/custom-main-menu)
 - [Pack Menu](https://www.curseforge.com/minecraft/mc-mods/packmenu)
@@ -12,3 +12,7 @@ If you’ve found an incompatible mod which isn’t already in the list, please 
 - [Main Menu Scale Mod](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
 - [Terraria Craft](https://www.curseforge.com/minecraft/mc-mods/terraria-craft)
 - [VanillaFix](https://www.curseforge.com/minecraft/mc-mods/vanillafix) (Useable, but some users have noticed problems with the VanillaFix crash screen, but I wasn't able to reproduce this)
+
+**[FABRIC] Incompatible Mods:**
+
+- 
