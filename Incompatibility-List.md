@@ -15,4 +15,4 @@ If you’ve found an incompatible mod which isn’t already in the list, please 
 
 ### [FABRIC] Incompatible Mods:
 
-- 
+- [Slight Gui Modifications](https://www.curseforge.com/minecraft/mc-mods/slight-gui-modifications)
