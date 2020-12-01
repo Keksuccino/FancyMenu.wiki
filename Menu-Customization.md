@@ -150,7 +150,7 @@ Add a [custom button](https://github.com/Keksuccino/FancyMenu/wiki/Custom-Button
 | delayonlyfirsttime | true/false    | No | If the button's appearance should only be delayed the first time it gets loaded or everytime. | delayonlyfirsttime = true |
 | onlydisplayin | outgame/singleplayer/multiplayer | No | If the button should only be visible in singleplayer, multiplayer or outgame (when no world is loaded). | onlydisplayin = singleplayer |
 | clicksound | Path to click sound | No | Set a custom click sound to the button. **ONLY WAV FILES ARE SUPPORTED!** | clicksound = path/to/sound.wav |
-| description | Button description | No | Set a description to the button that will be displayed when hovering it. Format code ´&n´ will switch to a new line. | description = Hey, what's up?&nI'm a button! |
+| description | Button description | No | Set a description to the button that will be displayed when hovering it. Format code `&n` will switch to a new line. | description = Hey, what's up?&nI'm a button! |
 
 ### setbuttontexture
 Customize the background texture of DEFAULT (not custom) buttons.
