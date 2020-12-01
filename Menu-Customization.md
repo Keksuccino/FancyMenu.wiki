@@ -106,13 +106,20 @@ Add [animations](https://github.com/Keksuccino/FancyMenu/wiki/Animations) as men
 | name            | The animation name(s). | Yes       | The name you gave your animation in its properties. If you want to add multiple animations, separate the names by commas.             | name = someanimation<br>----<br>name = someanimation, anotheranimation   |
 | random | true/false         | No        | If the animations should randomly switch between each other every time the menu gets loaded. (Only if more than one animation is defined) | random = true |
 
+### setbackgroundpanorama
+Set a custom [6-image panorama cube](https://github.com/Keksuccino/FancyMenu/wiki/Panoramas) as menu background.
+
+| Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
+|-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
+| name            | The panorama name. | Yes       | The name you gave your panorama in its properties file.            | name = your_panorama_name |
+
 ### texturizebackground
 Add a static image as menu background.
 
 | Variable | Assignable value(s) | Mandatory | Description               | Examples                |
 |----------|---------------------|-----------|---------------------------|-------------------------|
 | path     | The image path.     | Yes       | Specifies the image path. The image should be inside "config/fancymenu". | path = images/image.jpg |
-| panorama | true/false | No       | If the image is a panoramic image or not. Panoramic images will slowly move from one side to the other. | panorama = true |
+| wideformat | true/false | No       | If the image is a wide format/panoramic image or not. Panoramic images will slowly move from one side to the other. | wideformat = true |
 
 ### overridemenu
 Override a menu with a [custom GUI](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs).
