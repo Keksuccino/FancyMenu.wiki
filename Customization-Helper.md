@@ -16,7 +16,7 @@ You have to restart your game after changing or creating animations.
 The "Customization" button is a dropdown-menu containing many features to manage and customize your menu screens, allows you to create [custom GUIs](https://github.com/Keksuccino/FancyMenu/wiki/Custom-GUIs) and much more!
 
 ![2](https://user-images.githubusercontent.com/35544624/98875582-ca174780-247c-11eb-84f2-fdad96832b27.png)<br>
-(The image can be different from what this menu looks like now!)
+(The image can be different from how this menu looks like now!)
 
 ### Customization On/Off
 The first option in the customization dropdown toggles the customization system for the **current** menu.<br>
