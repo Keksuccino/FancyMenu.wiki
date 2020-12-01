@@ -47,7 +47,7 @@ panorama-meta {
 ```
 Only the `name` variable can be changed, all other stuff needs to stay the same!
 
-The `name` variable has to be the **unique** name for your panorama.<br>
+The `name` variable has to be the **unique** name of your panorama.<br>
 You will use this name later to identify your panorama.
 
 **Panorama Image Folder:**
