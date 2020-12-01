@@ -63,7 +63,7 @@ If you don't know how to find the .minecraft folder, please take a look at [this
 | enablehotkeys | true | true/false | If FancyMenu's hotkeys should be enabled or not. A restart is needed after changing this value. Disabling this option will completely remove the FancyMenu section from minecraft's controls menu. |
 | playmenumusic | true | true/false | Enable or disable the default minecraft menu music. |
 | playbackgroundsounds | true | true/false | Enable or disable the menu background sounds added by FancyMenu. |
-| defaultguiscale | -1 | GUI scale | A default GUI scale that will be set on first launch. Useful for modpacks. Cache data is saved in ´/mods/fancymenu/´. |
+| defaultguiscale | -1 | GUI scale | A default GUI scale that will be set on first launch. Useful for modpacks. Cache data is saved in `/mods/fancymenu/``. |
 | showdebugwarnings | true | true/false | If FancyMenu should print warnings to the game log. Errors are not affected by this. |
 
 ### Layout Editor
