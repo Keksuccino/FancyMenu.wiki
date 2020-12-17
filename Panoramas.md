@@ -11,7 +11,7 @@ It will give you a very good understanding of how MC panoramas work and how to m
 
 After watching the video, you will notice that creating MC panoramas can be a bit time-consuming.<br>
 To save you some time, maybe think about using a mod that creates these panoramas for you.<br>
-You can find some of them by searching for `minecraft panorama mod`, but one of them is called [Quark](https://www.curseforge.com/minecraft/mc-mods/quark).
+You can find some of them by searching for `minecraft panorama mod`, but one of them is [Panoramica](https://www.curseforge.com/minecraft/mc-mods/panoramica) (made by me).
 
 ## Preparing The Panorama
 
