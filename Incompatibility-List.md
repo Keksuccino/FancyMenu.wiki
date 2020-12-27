@@ -15,4 +15,4 @@ If you’ve found an incompatible mod which isn’t already in the list, please 
 
 ### [FABRIC] Incompatible Mods:
 
-- None
+- [Smooth Scrolling Everywhere](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere-fabric) (Works if "softmode" is enabled in the FancyMenu config)
