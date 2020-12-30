@@ -29,7 +29,7 @@ I'm very active in [discord](https://discord.gg/UzmeWkD) and will give my best t
 
 ### Menus of another mod are acting weird with FancyMenu installed, what can I do?
 This means, the other mod is not fully compatible with FancyMenu.<br>
-In this case, you will need to [exclude the menus](https://github.com/Keksuccino/FancyMenu/wiki/Exclude-Menus) of this mod from FancyMenu's customization system.
+In this case, please [disable customizations](https://github.com/Keksuccino/FancyMenu/wiki/Customization-Helper#customization-onoff) for this menu.
 
 ### The mod is crashing my game! What's wrong?
 I'm sorry to hear that! I always try to make FancyMenu as stable as possible, but if you encounter an error or crash, please [open a bug report ticket](https://github.com/Keksuccino/FancyMenu/issues) with detailed informations about what happened and I will give my best to help you and fix the bug!
@@ -43,11 +43,9 @@ That's great! If you have an idea for FancyMenu, please [open a feature request]
 ### Where can I share my cool menu with the community?
 You can share your creations in [r/fancymenu](https://www.reddit.com/r/FancyMenu/) or via [discord](https://discord.gg/UzmeWkD)!
 
-### Will you backport the mod to MC 1.11 and lower and/or add support for MC 1.13?
-No, sorry.<br>
-There are other mods like FancyMenu for older versions of the game you can use as an alternative.
-
-Maintaining so much versions and keeping its features synchronized with each other would be too much work for me.
+### Will you backport the mod to MC version X?
+It's possible that I backport FancyMenu to more older versions in the future, but asking me will not make the porting-process any faster.<br>
+You will know it when you see the download on the CurseForge page.
 
 ### Why isn’t it possible to remove the mojang copyright text in the main menu?
 I will not touch copyright notices for obvious reasons.<br>
