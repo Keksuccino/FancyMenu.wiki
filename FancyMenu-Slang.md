@@ -8,7 +8,7 @@ This page explains some of the commonly used special terms of FancyMenu.
 Layouts are (mostly bundled) customizations you apply to a menu screen.
 For example, when you move a button, hide another one and save these customizations to a customization file (manually or by using the layout editor), this customization file will be a layout.
 
-### Customization File
+### Layout File | Customization File
 Customization files are files that contain all important informations for a layout.
 These files will be automatically generated when using the layout editor.
 You can [manually edit these files or completely create one](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) on your own, by opening it with a normal text editor.
