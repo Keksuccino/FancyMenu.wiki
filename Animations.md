@@ -17,7 +17,7 @@ For now, only create the **blank** properties file and move on to the next step.
 
 ![2](https://user-images.githubusercontent.com/35544624/98874546-c1257680-247a-11eb-8ea4-c77d18b59b8e.png)
 
-The actual animation part comes now. There are two ways to get FancyMenu play your animation.
+The actual animation part comes now. There are two ways to get FancyMenu to play your animation.
 
 ### First Way: Using Individual Frame Images
 You can feed FancyMenu with frame images, which means you split your animation to its individual frames, so you have every frame of the animation as individual image.
