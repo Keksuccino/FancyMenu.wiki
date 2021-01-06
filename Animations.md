@@ -33,7 +33,7 @@ These frame images **always need** to be named like `1.png`, `2.png`, `3.png` an
 Valid file types for frame images are **PNG** and **JPEG/JPG**.
 
 ### Second Way: Using GIFs
-The faster way to setup animations is to use GIF files. Of course this will be the faster way, but it will probably result in a much higher quality loss too, because GIFs are known for its limited color support and pixel artifacts.
+The faster way to setup animations is by using GIF files. Of course this will be the faster way, but it will probably result in a much higher quality loss too, because GIFs are known for its limited color support and pixel artifacts.
 
 To use a GIF as your animation, just do the same as when creating animations with individual frames, but instead of creating an `animation` folder, you just name your GIF file `animation.gif` and put it to the home directory of your animation (same directory as where the `properties.txt` file is located at).
 
