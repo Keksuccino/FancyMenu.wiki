@@ -4,7 +4,7 @@ As of FancyMenu v1.7.0, you can make your own slideshows and display them in men
 
 ## Getting started
 
-Every animation has to be in its own folder **inside** the slideshows directory located at `.minecraft/config/fancymenu/slideshows/`.
+Every slideshow has to be in its own folder **inside** the slideshows directory located at `.minecraft/config/fancymenu/slideshows/`.
 
 ![1](https://user-images.githubusercontent.com/35544624/105209961-b823e600-5b4a-11eb-8ed2-1016d3b05815.png)
 
@@ -35,7 +35,7 @@ Yes, images are a very important part for your slideshow, but now comes the **re
 At the beginning, you've created an empty `properties.txt` file in your slideshow home directory.<br>
 This file needs to be filled with important stuff now.
 
-Just like with [panoramas](./Panoramas.md), you need to add informations about your slideshow to this file.
+Just like with [panoramas](./Panoramas), you need to add informations about your slideshow to this file.
 
 Every slideshow properties file should look like this:
 
