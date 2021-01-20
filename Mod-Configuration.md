@@ -10,6 +10,18 @@ If you don't know how to find the `.minecraft` folder, please take a look at [th
 
 ## Categories and its Variables
 
+### General
+
+| Variable | Default | Assignable values | Description |
+|-|-|-|-|
+| enablehotkeys | true | true/false | If FancyMenu's hotkeys should be enabled or not. A restart is needed after changing this value. Disabling this option will completely remove the FancyMenu section from minecraft's controls menu. |
+| playmenumusic | true | true/false | Enable or disable the default minecraft menu music. |
+| stopworldmusicwhencustomizable | false | true/false | If the vanilla **world** music should be stopped when opening a **customizable** menu. |
+| playbackgroundsounds | true | true/false | Enable or disable the menu background sounds added by FancyMenu. |
+| playbackgroundsoundsinworld | false | true/false | If menu background sounds added by FancyMenu should be played while in a world. |
+| defaultguiscale | -1 | GUI scale | A default GUI scale that will be set on first launch. Useful for modpacks. Cache data is saved in `/mods/fancymenu/`. |
+| showdebugwarnings | true | true/false | If FancyMenu should print warnings to the game log. Errors are not affected by this. |
+
 ### Customization
 
 | Variable                 | Default | Assignable values | Description                                                                                                         |
@@ -29,14 +41,24 @@ If you don't know how to find the `.minecraft` folder, please take a look at [th
 | hideforgenotifications  | false   | true/false           | Hides all forge notifications like the beta warning or the forge update notification.                |
 | copyrightposition       | bottom-right | top-left, top-centered, top-right, bottom-left, bottom-centered, bottom-right | Sets the position of the copyright notice. |
 
+### World Loading Screen
+
+| Variable                | Default | Assignable values    | Description                                                                                          |
+|-------------------------|---------|----------------------|------------------------------------------------------------------------------------------------------|
+| showloadingscreenanimation | true | true/false | If the chunk loading animation of the world loading screen should be visible. **Only MC 1.15+!** |
+| showloadingscreenpercent | true | true/false | If the loading percent text of the world loading screen should be visible. **Only MC 1.15+!** |
+
 ### Mainmenu Splash
 
 | Variable       | Default | Assignable values   | Description                                                            |
 |----------------|---------|---------------------|------------------------------------------------------------------------|
-| hidesplashtext | false   | true/false          | If the splash text should be hidden or not.                            |
-| splashrotation | -20     | The rotation value. | Sets the rotation for the splash text.                                 |
-| splashoffsetx  | 0       | The X offset.       | Sets the horizontal offset based on the original splash text position. |
-| splashoffsety  | 0       | The Y offset.       | Sets the vertical offset based on the original splash text position.   |
+| hidesplashtext | false   | true/false | If the splash text should be hidden or not. |
+| splashcolor | #ffff00 | HEX color | Set the base color of the splash text. |
+| splashtextfile | EMPTY | Path to text file | Set a custom **TXT** file with splash texts. One splash text per text line. |
+| splashorientation | original | original, top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | Set the orientation of the splash text. This is the origin point from where the splash text position is calculated. |
+| splashrotation | -20 | The rotation value. | Sets the rotation for the splash text. |
+| splashx  | 0 | The X position. | Sets the horizontal splash position using its orientation as origin point (X:0 Y:0). |
+| splashy  | 0 | The Y position. | Sets the vertical splash position using its orientation as origin point (X:0 Y:0). |
 
 ### Loading
 
@@ -56,18 +78,9 @@ If you don't know how to find the `.minecraft` folder, please take a look at [th
 | customwindowtitle | [empty] | Custom window title. | Specify a custom minecraft window title. |
 | customwindowicon | false | true/false | Enables custom minecraft window icons. |
 
-### General
-
-| Variable | Default | Assignable values | Description |
-|-|-|-|-|
-| enablehotkeys | true | true/false | If FancyMenu's hotkeys should be enabled or not. A restart is needed after changing this value. Disabling this option will completely remove the FancyMenu section from minecraft's controls menu. |
-| playmenumusic | true | true/false | Enable or disable the default minecraft menu music. |
-| playbackgroundsounds | true | true/false | Enable or disable the menu background sounds added by FancyMenu. |
-| defaultguiscale | -1 | GUI scale | A default GUI scale that will be set on first launch. Useful for modpacks. Cache data is saved in `/mods/fancymenu/`. |
-| showdebugwarnings | true | true/false | If FancyMenu should print warnings to the game log. Errors are not affected by this. |
-
 ### Layout Editor
 
 | Variable | Default | Assignable values | Description |
 |-|-|-|-|
 | showvanillamovewarning | true | true/false | Enable or disable the warning notification when trying to move an orientation-less vanilla button in the layout editor. |
+| popupmenuscale | 1.0 | The menu scale | Set the scale of the popup menus you see when rightclicking objects in the editor. |
