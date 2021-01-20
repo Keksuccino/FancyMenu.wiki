@@ -52,6 +52,7 @@ slideshow-meta {
    fadespeed = 12.0
 }
 ```
+Only the variables inside the `slideshow-meta` section can be changed!
 
 ### name
 This is the name of your slideshow. You need it to identify your slideshow when using it.<br>
