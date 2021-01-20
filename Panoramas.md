@@ -43,12 +43,31 @@ type = panorama
 
 panorama-meta {
   name = name_of_your_panorama
+  speed = 1.0
+  fov = 85.0
+  angle = 25.0
 }
 ```
-Only the `name` variable can be changed, all other stuff needs to stay the same!
+Only the variables inside the `panorama-meta` section can be changed!
 
-The `name` variable has to be the **unique** name of your panorama.<br>
+### name
+This has to be the **unique** name of your panorama.<br>
+It's not possible to load two panoramas with the same name!<br>
 You will use this name later to identify your panorama.
+
+### speed
+The speed at which your panorama rotates.<br>
+This value is a speed multiplicator. For example, `1.0` is default speed, `2.0` doubles the speed and `0.5` will half it.<br>
+Negative values are not supported, use decimal values to slow the speed.
+
+### fov
+The field of view.<br>
+The default FOV is `85.0`.<br>
+Using too big or small values here will break the panorama. Just play around with it to find the FOV you want.
+
+### angle
+The vertical angle at which the panorama is viewed.<br>
+The default angle is `25.0`.
 
 **Panorama Image Folder:**
 
