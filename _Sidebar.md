@@ -14,3 +14,4 @@
   * [Menu Customization](./Menu-Customization)
   * [Mod Configuration](./Mod-Configuration)
   * [Panoramas](./Panoramas)
+  * [Slideshows](./Slideshows)
