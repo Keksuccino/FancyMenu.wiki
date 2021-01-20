@@ -2,7 +2,7 @@
 
 The menu customization system allows you to customize nearly every menu in the game, even menus from other mods!
 
-> **NOTE:** This documentation page is focused on **manually** creating layouts for menus. If you don't want to do this, you can use the [layout editor](https://github.com/Keksuccino/FancyMenu/wiki/Layout-Editor) to edit menus ingame with a GUI, like you know it from all the fancy editing softwares out there.
+> **NOTE:** This documentation page is focused on **manually** creating layouts for menus. If you don't want to do this, you can use the [layout editor](./Layout-Editor) to edit menus ingame with a GUI, like you know it from all the fancy editing softwares out there.
 
 ## Getting started
 
@@ -113,6 +113,27 @@ Set a custom [6-image panorama cube](https://github.com/Keksuccino/FancyMenu/wik
 |-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
 | name            | The panorama name. | Yes       | The name you gave your panorama in its properties file.            | name = your_panorama_name |
 
+### setbackgroundslideshow
+Set one of your [slideshows](./Slideshows) as menu background.
+
+| Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
+|-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
+| name            | The slideshow name. | Yes       | The name you gave your slideshow in its properties file.            | name = your_slideshow_name |
+
+### setcloseaudio
+Play a sound when the menu is getting closed.
+
+| Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
+|-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
+| path            | The sound file path. | Yes       | The path to your **WAV** sound file.            | name = config/mysound.wav |
+
+### setopenaudio
+Play a sound when the menu is getting opened.
+
+| Variable        | Assignable value(s) | Mandatory | Description                                                       | Examples                |
+|-----------------|---------------------|-----------|-------------------------------------------------------------------|-------------------------|
+| path            | The sound file path. | Yes       | The path to your **WAV** sound file.            | name = config/mycoolersound.wav |
+
 ### texturizebackground
 Add a static image as menu background.
 
@@ -160,6 +181,14 @@ Customize the background texture of DEFAULT (not custom) buttons.
 | identifier        | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
 | backgroundnormal  | Path to texture     | Yes       | The normal button background (not hovered).                                                                                                                                                                                      | backgroundnormal = path/to/texture.png                     |
 | backgroundhovered | Path to texture     | Yes       | The hovered button background (mouse over button).                                                                                                                                                                               | backgroundhovered = path/to/texture.png                    |
+
+### setbuttondescription
+Set a description to a **vanilla** button that is displayed when hovering the button.
+
+| Variable          | Assignable value(s) | Mandatory | Description                                                                                                                                                                                                                      | Examples                                                   |
+|-------------------|---------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| identifier        | Button key or id    | Yes       | The button identifier. This can be the button ID (written as `%id=<button id>%`) or its key. Both can be found by using the "Button Info" feature in menus. Just hover over a button with your mouse to get useful informations. | identifier = %id=1%<br>----<br>identifier = the.button.key |
+| description  | The description text | Yes | The text of your description. You can go to a new text line by using the format code `&n`. | description = Hello, what's up?&nThis is a new line. |
 
 ### clickbutton
 Automatically click default menu buttons X times when the menu gets loaded.
@@ -262,6 +291,31 @@ Add web text from an URL to your menu.
 | shadow | true/false | No | If your text should have a visible shadow or not. | shadow = true |
 | multiline | true/false | No | If the system should only display the first line of text or all lines. | multiline = true |
 
+### addentity
+Add a player entity to your menu.
+
+| Variable | Assignable values(s) | Mandatory | Description | Examples |
+|-------------|------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| playername | The name of the entity | No | The name displayed above the entity's head. When set to a real player name, the skin and cape of the entity will automatically be set to the player's skin and cape. | playername = Somali |
+| x | The horizontal position | No | Moves the entity to the given position on its horizontal axis. | x = 20 |
+| y | The vertial position | No | Moves the entity to the given position on its vertical axis. | y = -100 |
+| orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No | Aligns the entity by the given orientation. | orientation = bottom-left |
+| scale | The entity scale | No | The size of the entity. For example, the player entity in the inventory has a scale of 30. | scale = 60 |
+| skinpath | Path to skin texture | No | Set a custom skin to the entity by using a **local** skin texture image. Can be used as backup texture when the web skin download failed. | skinpath = config/TheTeddynator.png |
+| skinurl | URL to skin texture | No | Set a custom skin to the entity by using a **web** skin texture image. | skinurl = https://mywebsite.com/TheTeddynator.png |
+| capepath | Path to cape texture | No | Set a custom cape to the entity by using a **local** cape texture image. Can be used as backup texture when the web cape download failed. | capepath = config/EpicLookingBadassCape.png |
+| capeurl | URL to cape texture | No | Set a custom cape to the entity by using a **web** cape texture image. | capeurl = https://mywebsite.com/EpicLookingBadassCape.png |
+| slim | true/false | No | If the entity should use the slim (small arms) model. | slim = true |
+| crouching| true/false | No | If the entity should crouch. | crouching = true |
+| showname | true/false | No | If the entity name should be visible above its head. | showname = false |
+| parrot | true/false | No | If the entity should have a parrot sitting on its shoulder. | parrot = true |
+| slim | true/false | No | If the entity should use the slim (small arms) model. | slim = true |
+| autorotation | true/false | No | If the entity should automatically follow the mouse cursor. | autorotation = true |
+| headrotationx | The horizontal head rotation | No | Set the horizontal head rotation. Will be ignored when auto-rotation is enabled. | headrotationx = 90.0 |
+| headrotationy | The vertical head rotation | No | Set the vertical head rotation. Will be ignored when auto-rotation is enabled. | headrotationy = 20.0 |
+| bodyrotationx | The horizontal body rotation | No | Set the horizontal body rotation. Will be ignored when auto-rotation is enabled. | bodyrotationx = 70.0 |
+| bodyrotationy | The vertical body rotation | No | Set the vertical body rotation. Will be ignored when auto-rotation is enabled. | bodyrotationy = 10.0 |
+
 ### addtexture
 Add an image to a menu.<br>
 As of version 1.5, this action supports GIF files, but using large GIFs with too many frames will cause the game and the GIF to lag when playing for the first time.
@@ -287,6 +341,19 @@ Add an web image to a menu by its URL.
 | width | The image width | No | The width of your texture. This can be any value, but stretching a small texture too much makes it blurred. | width = 150 |
 | height | The image height | No | The height of your texture. This can be any value, but stretching a small texture too much makes it blurred. | height = 30 |
 
+### addshape
+Add a basic shape to your menu.
+
+| Variable | Assignable values(s) | Mandatory | Description | Examples |
+|-------------|------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| shape | rectangle, | Yes | The shape type. There's currently only the rectangle shape type. More will be added soon. | shape = rectangle |
+| color | The shape HEX RGBA color | Yes | The HEX color of your shape. This supports opacity (RGB**A**)! | color = #ffffff30 |
+| x | The horizontal position | No | Moves the shape to the given position on its horizontal axis. | x = 20 |
+| y | The vertial position | No | Moves the shape to the given position on its vertical axis. | y = -100 |
+| orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No | Aligns the shape by the given orientation. | orientation = top-left |
+| width | The width | No | The width of your shape. | width = 150 |
+| height | The height | No | The height of your shape. | height = 30 |
+
 ### addanimation
 Add an animation to a menu.
 
@@ -298,6 +365,18 @@ Add an animation to a menu.
 | orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the animation by the given value. This will not override its animation properties.                                                                         | orientation = top-right  |
 | width       | The animation width                                                                                              | No        | The width of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties.  | width = 50               |
 | height      | The animation height                                                                                             | No        | The height of your animation. This can be any value, but stretching a small animation too much makes it blurred. This will not override its animation properties. | height = 50              |
+
+### addslideshow
+Add a [slideshow](./Slideshows] to your menu.
+
+| Variable    | Assignable value(s)                                                                                              | Mandatory | Description                                                                                                                                                       | Examples                 |
+|-------------|------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
+| name        | The slideshow name                                                                                               | Yes       | The name you gave your slideshow in its properties file.                                                                                                         | name = memes_of_the_world |
+| x           | The horizontal slideshow position                                                                                | No        | Moves the slideshow to the given position on its horizontal axis. This will not override its slideshow properties.                                                | x = 60                  |
+| y           | The vertical slideshow position                                                                                  | No        | Moves the slideshow to the given position on its vertical axis. This will not override its slideshow properties.                                                  | y = 40                  |
+| orientation | top-left, mid-left, bottom-left, top-centered, mid-centered, bottom-centered, top-right, mid-right, bottom-right | No        | Aligns the slideshow by the given value. This will not override its slideshow properties.                                                                         | orientation = top-right  |
+| width       | The slideshow width                                                                                              | No        | The width of your slideshow. This can be any value, but stretching a small slideshow too much makes it blurred. This will not override its slideshow properties.  | width = 50               |
+| height      | The slideshow height                                                                                             | No        | The height of your slideshow. This can be any value, but stretching a small slideshow too much makes it blurred. This will not override its slideshow properties. | height = 50              |
 
 ### setscale
 Force the menu to load with a specific GUI scale.<br>
