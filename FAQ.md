@@ -8,7 +8,10 @@ Please read this before asking anything.
 FancyMenu is a forge-based minecraft mod to [customize](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) the look and feel of menus in the game, including adding new elements to menus.
 
 ### How to get rid of the customization buttons at the top of menus?
-You can toggle its visibility by pressing **CTRL + C** (by default; changeable in settings) or by changing "showcustomizationbuttons" in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) to "false".
+You can toggle its visibility by pressing **CTRL + C** (by default; changeable in MC settings) or by changing "showcustomizationbuttons" in the [config](https://github.com/Keksuccino/FancyMenu/wiki/Mod-Configuration) to "false".
+
+If the hotkey isn't working, it could be a hotkey conflict.<br>
+It that case, please check the controls settings and change the hotkey.
 
 ### How can I customize menus?
 If you're new to FancyMenu, please take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/). It will help you to understand how FancyMenu works and how to make your menus awesome!
