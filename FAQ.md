@@ -19,7 +19,7 @@ If you don't know what's the meaning of one of FancyMenu's special terms, you ca
 ### Can I use FancyMenu in my modpack?
 Yes! You can freely use FancyMenu without any special requirements!
 
-### Why is my custom audio not working?
+### Why is my audio not working?
 There are 3 things that could cause your audio to not play correctly in FancyMenu.
 
 **1. The audio is not compatible with FancyMenu.**<br>
