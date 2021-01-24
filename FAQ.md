@@ -19,6 +19,21 @@ If you don't know what's the meaning of one of FancyMenu's special terms, you ca
 ### Can I use FancyMenu in my modpack?
 Yes! You can freely use FancyMenu without any special requirements!
 
+### Why is my custom audio not working?
+There are 3 things that could cause your audio to not play correctly in FancyMenu.
+
+**1. The audio is not compatible with FancyMenu.**<br>
+Please be sure that your audio has:
+- A sample rate of 48KHz
+- A bit rate of 16bit
+- And is a valid **WAV** file that works outside of MC
+
+**2. Your volume is too low.**<br>
+Maybe your MC **master** volume is too low for you to hear the audio.
+
+**3. One of your other mods is incompatible with FancyMenu and causes audio issues.**<br>
+In that case, please open a GitHub issue.
+
 ### Resizing the minecraft window or changing the scale destroys my layout, what can I do?
 You're probably using different/wrong orientations for your elements. Always use the same orientation for elements that should stay in the same position to each other. Take a look at the [wiki](https://github.com/Keksuccino/FancyMenu/wiki/Menu-Customization) if you want to learn more about orientations.
 
