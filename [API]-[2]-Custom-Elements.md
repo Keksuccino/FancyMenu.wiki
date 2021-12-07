@@ -5,7 +5,7 @@ The FancyMenu API allows you to add your own custom elements via an extension mo
 The API is only available in FancyMenu v2.3.6+!
 
 ## 1. Preparing Your Workspace
-To prepare your workspace for the FancyMenu API, please take a look at the [Preparing The Workspace](./24x-api-preparing-the-workspace) wiki page.
+To prepare your workspace for the FancyMenu API, please take a look at the [Preparing The Workspace](./%5BAPI%5D-%5B1%5D-Prepare-Workspace) wiki page.
 
 ## 2. Adding New Elements
 Every custom element (or **item**, as elements are called internally) needs to be wrapped into a [CustomizationItemContainer](https://github.com/Keksuccino/FancyMenu/blob/forge-1.17/src/main/java/de/keksuccino/fancymenu/api/item/CustomizationItemContainer.java).<br>
