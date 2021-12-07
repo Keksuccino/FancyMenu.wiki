@@ -31,14 +31,14 @@ To change this, simply switch this option to **On** by leftclicking it.<br>
 ![customization-on-off](https://user-images.githubusercontent.com/35544624/111200785-5fa91c00-85c2-11eb-812f-22d422832787.png)
 
 #### 2.2. Layouts
-This option allows you to create and manage [layouts](./25x-fancymenu-slang#bkmrk-layout) for the current menu.<br>
-With layouts, you can completely customize the look and feel of menus by using the [Layout Editor](./25x-Layout-Editor).
+This option allows you to create and manage [layouts](./Fancymenu-Slang) for the current menu.<br>
+With layouts, you can completely customize the look and feel of menus by using the [Layout Editor](./Layout-Editor).
 
 ![layouts](https://user-images.githubusercontent.com/35544624/111201345-f675d880-85c2-11eb-8eb5-69b5a92c5ff4.png)
 
 #### 2.3. Advanced
 The last option in this tab contains things for **advanced users**.<br>
-You can **override** the current menu with one of your [custom GUIs](./25x-custom-guis) here.
+You can **override** the current menu with one of your [custom GUIs](./Custom-GUIs) here.
 
 You need to enable the **Advanced Mode** in the [FancyMenu Settings](./25x-fancymenu-settings) to enable this tab!
 
