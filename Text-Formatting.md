@@ -12,9 +12,9 @@ These formatting codes can be inserted in texts to change everything **after** t
 
 A list of all formatting codes along with a detailed description of how to use these codes can be found in the [official Minecraft wiki](https://minecraft.fandom.com/wiki/Formatting_codes).
 
-> **IMPORTANT**: The Minecraft wiki will use `Â§` as formatting code prefix, but FancyMenu needs the alternative code format, so please use `&` instead of `Â§` in FancyMenu!
+> **IMPORTANT**: The Minecraft wiki will use `§` as formatting code prefix, but FancyMenu needs the alternative code format, so please use `&` instead of `§` in FancyMenu!
 
-For example, `&cThis is a Â§ecolored text.` will show `This is a` as red text and `colored text.` as yellow text, because `&c`, the formatting code for red, is written before `This is a`, so everything after this formatting code will be red, until another formatting code is used. In this case, red is replaced with yellow after using `&e`, the formatting code for yellow.
+For example, `&cThis is a &ecolored text.` will show `This is a` as red text and `colored text.` as yellow text, because `&c`, the formatting code for red, is written before `This is a`, so everything after this formatting code will be red, until another formatting code is used. In this case, red is replaced with yellow after using `&e`, the formatting code for yellow.
 
 ## 2. How to Change the Text Scale
 
