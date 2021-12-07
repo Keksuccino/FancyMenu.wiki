@@ -1,3 +1,6 @@
+# WIP! DO NOT USE YET!
+
+
 ## Getting started
 
 First things first, thank you for trying out FancyMenu!
