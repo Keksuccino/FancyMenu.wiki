@@ -1,6 +1,9 @@
 ## About
 As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by clicking a button or overriding game menus with them.
 
+> <b>NOTE:</b> The options to create custom GUIs are disabled by default.<br>
+You will need to enable the <b>Advanced Mode</b> in the [FancyMenu Settings](./Mod-Settings).
+
 <b>PLEASE NOTE THAT IT'S NOT RECOMMENDED TO OVERRIDE VANILLA GUIS WITH CUSTOM ONES, YOU SHOULD [USE A LAYOUT](./Customization-Helper#22-layouts) FOR THIS INSTEAD!</b><br>
 
 ## Creating a Custom GUI
