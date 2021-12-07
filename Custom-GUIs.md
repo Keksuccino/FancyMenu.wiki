@@ -4,7 +4,7 @@ As of version 1.4, FancyMenu supports creating custom GUIs, displaying them by c
 > <b>NOTE:</b> The controls to create custom GUIs are disabled by default.<br>
 You will need to enable the <b>Advanced Mode</b> in the [FancyMenu Settings](./Mod-Settings).
 
-<b>PLEASE NOTE THAT IT'S NOT RECOMMENDED TO OVERRIDE VANILLA GUIS WITH CUSTOM ONES, YOU SHOULD [USE A LAYOUT](./Customization-Helper#22-layouts) FOR THIS INSTEAD!</b><br>
+> <b>NOTE:</b> <b>PLEASE NOTE THAT IT'S NOT RECOMMENDED TO OVERRIDE VANILLA GUIS WITH CUSTOM ONES, YOU SHOULD [USE A LAYOUT](./Customization-Helper#22-layouts) FOR THIS INSTEAD!</b><br>
 
 ## Creating a Custom GUI
 To create a new GUI, navigate to the [Custom GUIs](./24x-customization-helper#bkmrk-managing-custom-guis) tab in the [Customization Helper](./24x-customization-helper) and click on **New**.
